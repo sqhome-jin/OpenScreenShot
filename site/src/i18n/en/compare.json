@@ -70,7 +70,7 @@
     },
     {
       "feature": "Readable source",
-      "oss": "github.com/sqhome-jin/OpenScreenShot",
+      "oss": "github.com/sqhome-jin/one-frame",
       "fpc": "None",
       "gfp": "Old GitHub, not the shipping binary"
     }

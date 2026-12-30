@@ -1,17 +1,14 @@
 {
   "meta": {
-    "title": "ドキュメント — One Frame",
-    "description": "One Frame のドキュメント。オープンソースの Chrome 拡張機能のインストール方法と、スクリーンショットのキャプチャ、注釈、書き出しの方法。"
+    "title": "ドキュメント — One Frame"
   },
   "doc": {
     "label": "インストール · キャプチャ · 注釈 · 書き出し",
-    "heading": "ドキュメント",
-    "lead": "オープンソースの Chrome 向けスクリーンショット＆注釈拡張機能、One Frame のインストール方法と使い方。"
+    "heading": "ドキュメント"
   },
   "tocHead": "このページの内容",
   "install": {
     "heading": "インストール",
-    "intro": "One Frame は Chrome ウェブストアで入手できます。",
     "steps": [
       "Chrome で <a href=\"{storeUrl}\" target=\"_blank\" rel=\"noopener\">One Frame のページ</a>を開きます。",
       "<strong>Chrome に追加</strong>をクリックします。",
@@ -102,7 +99,6 @@
   },
   "record": {
     "heading": "タブを録画",
-    "intro": "タブの録画は Chrome 版で使えます。Firefox 版は現在スクリーンショットのみに対応しています。ポップアップの<strong>録画</strong>をクリックすると、ページの隣に録画タブが開きます。録画中は <kbd>Alt+Shift+X</kbd> を押すと、どのタブからでも停止できます。初めて録画するとき、Chrome がタブキャプチャの許可を 1 回求めます。",
     "start": {
       "title": "録画を開始",
       "p1": "録画タブには、ページの画像とカメラのライブ映像が表示されます。そこで<strong>マイク</strong>、<strong>タブの音声</strong>、<strong>ウェブカメラ</strong>をオンにします。ブラウザーの許可の確認はそのタブに表示されます。画像の上をドラッグするとページの一部だけを録画できます。<strong>タブ全体</strong>のままでもかまいません。<strong>録画を開始</strong>をクリックすると、One Frame がページに切り替えます。",

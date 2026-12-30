@@ -1,13 +1,9 @@
 {
-  "meta": {
-    "title": "Chrome・Firefox 向けページ全体のスクリーンショット — One Frame",
-    "description": "Chrome と Firefox でページ全体をスクリーンショット。注釈を付けて画像や PDF として保存できます。すべての処理はデバイス上で完結。無料・オープンソースで、アカウントは不要です。"
-  },
+  "meta": {},
   "hero": {
     "note": "無料・オープンソース",
     "title1": "ページ全体をスクリーンショット。",
     "title2": "すべてローカル。プライバシーを保護。使い方は簡単。",
-    "sub": "Chrome や Firefox でページをキャプチャ。注釈を付けて画像や PDF として保存できます。アカウントは不要です。",
     "viewOnGithub": "GitHub で見る",
     "tablistLabel": "拡張機能の画面"
   },
@@ -41,7 +37,6 @@
   "proof": {
     "ariaLabel": "数字で見る",
     "users": "Chrome ウェブストアで {n} ユーザー",
-    "firefoxUsers": "Firefox Add-ons で {n} ユーザー",
     "npm": "npm で {n} ダウンロード",
     "mit": "MIT ライセンス",
     "offline": "オフラインで動作"
@@ -145,7 +140,6 @@
         "title": "編集して保存",
         "body": "注釈を付けてからスクリーンショットをコピーするか、画像や PDF として保存します。書き出したファイルにウォーターマークは入りません。"
       }
-    ],
-    "browsersFine": "スクリーンショットはデスクトップ版 Firefox、Chrome、Edge、Brave、Arc などの Chromium 系ブラウザに対応。録画は Chrome のみ対応しています。"
+    ]
   }
 }

@@ -1,17 +1,14 @@
 {
   "meta": {
-    "title": "說明文件 — One Frame",
-    "description": "One Frame 說明文件。如何安裝這個開放原始碼 Chrome 擴充功能，以及如何擷取、註解與匯出截圖。"
+    "title": "說明文件 — One Frame"
   },
   "doc": {
     "label": "安裝 · 擷取 · 註解 · 匯出",
-    "heading": "說明文件",
-    "lead": "如何安裝與使用 One Frame——開放原始碼的 Chrome 截圖與註解擴充功能。"
+    "heading": "說明文件"
   },
   "tocHead": "本頁內容",
   "install": {
     "heading": "安裝",
-    "intro": "One Frame 可在 Chrome 線上應用程式商店取得。",
     "steps": [
       "在 Chrome 開啟 <a href=\"{storeUrl}\" target=\"_blank\" rel=\"noopener\">One Frame 的商店頁面</a>。",
       "點「<strong>加到 Chrome</strong>」。",
@@ -102,7 +99,6 @@
   },
   "record": {
     "heading": "錄製分頁",
-    "intro": "Chrome 版支援錄製分頁；Firefox 版目前只支援截圖。點選彈出視窗中的<strong>錄影</strong>，會在頁面旁開啟錄製分頁。錄製進行時，在任何分頁按下 <kbd>Alt+Shift+X</kbd> 都能停止。第一次錄製時，Chrome 會要求一次分頁擷取權限。",
     "start": {
       "title": "開始錄影",
       "p1": "錄製分頁會顯示頁面的圖片和攝影機的即時畫面。在那裡開啟<strong>麥克風</strong>、<strong>分頁音訊</strong>或<strong>視訊鏡頭</strong>；瀏覽器本身的權限要求會出現在該分頁中。在圖片上拖曳可以只錄製頁面的一部分，也可以保留<strong>整個分頁</strong>。點選<strong>開始錄製</strong>，One Frame 會切換到你的頁面。",

@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "Full-Page Screenshots for Chrome & Firefox — One Frame",
-    "description": "Capture full-page screenshots in Chrome and Firefox. Annotate and save as an image or PDF, all on your device. Free and open source. No account required."
+    "title": "Full-Page Screenshots for Chrome — One Frame",
+    "description": "Capture full-page screenshots in Chrome and Chromium browsers. Annotate and save as an image or PDF, all on your device. Free and open source. No account required."
   },
   "hero": {
     "note": "Free and open source",
     "title1": "Full-page screenshots.",
     "title2": "Fully local. Private. Easy to use.",
-    "sub": "Capture pages in Chrome or Firefox. Add annotations, then save an image or PDF. No account required.",
+    "sub": "Capture pages in Chrome and Chromium browsers. Add annotations, then save an image or PDF. No account required.",
     "viewOnGithub": "View on GitHub",
     "tablistLabel": "The extension's screens"
   },
@@ -41,7 +41,6 @@
   "proof": {
     "ariaLabel": "In numbers",
     "users": "{n} users on the Chrome Web Store",
-    "firefoxUsers": "{n} users on Firefox Add-ons",
     "npm": "{n} downloads on npm",
     "mit": "MIT licensed",
     "offline": "Works offline"
@@ -146,6 +145,6 @@
         "body": "Add annotations, then copy the screenshot or save an image or PDF. Exports have no watermark."
       }
     ],
-    "browsersFine": "Screenshots work on desktop Firefox, Chrome, Edge, Brave, Arc and other Chromium browsers. Recording is Chrome-only."
+    "browsersFine": "Screenshots work on Chrome, Edge, Brave, Arc and other Chromium browsers."
   }
 }

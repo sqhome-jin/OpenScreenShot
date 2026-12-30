@@ -3,10 +3,6 @@
     "message": "Zrzut całej strony i nagrywanie ekranu - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "Zrzut całej strony - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "Zrzut całej strony jednym kliknięciem. Open source, 100% prywatnie, bez konta, bez wysyłania.",
     "description": "Extension description shown in the Chrome Web Store and extensions page."

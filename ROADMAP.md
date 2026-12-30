@@ -5,7 +5,7 @@ core promise: **100% local, no servers, no accounts, no new data collection.** T
 and MCP server run locally by default and use OpenScreenShot Cloud only when you ask.
 Roadmap items are not commitments or dated promises — votes, feedback, and pull
 requests are all welcome (see [CONTRIBUTING.md](./CONTRIBUTING.md)), and
-[open an issue](https://github.com/sqhome-jin/OpenScreenShot/issues) to champion an idea.
+[open an issue](https://github.com/sqhome-jin/one-frame/issues) to champion an idea.
 
 **Status legend:** 🧭 exploring · 📋 planned · 🚧 in progress · ✅ shipped
 
@@ -17,7 +17,7 @@ For recording, prioritize removing sections from the middle of a take.
 
 Keep Express mode simple. Surface additional choices where they are useful—in capture
 options, editor tools, or history—without adding steps to the default capture flow.
-New screenshot workflows should support Chrome and Firefox; recording capabilities
+New screenshot workflows should support Chrome and Chromium; recording capabilities
 remain browser-dependent.
 
 ## Capture

@@ -10,10 +10,9 @@ Web Store, because it does not depend on GitHub being up.
 
 One Frame does **not** collect usage data automatically, and it has no analytics and no account. Screenshots, recordings, and settings stay on your device.
 
-Two things can leave the device, and only because you send them:
-
-- Feedback you type on the uninstall page. See [Install and uninstall](#install-and-uninstall).
-- An error report you review and send from the popup after a capture fails. See [Capture error reports](#capture-error-reports).
+One thing can leave the device, and only because you send it: an error report you
+review and send from the popup after a capture fails. See
+[Capture error reports](#capture-error-reports).
 
 ## How it works
 
@@ -67,32 +66,15 @@ left out unless you check **Include page address and title**. The query string a
 are removed either way, so a token in the address is not included. The report also contains
 the error text, any detail you type, the extension version, and your UI language.
 
-On Firefox, including the address asks for permission to share browsing activity and website
-content for that report. The Firefox manifest declares that collection as optional. If you
-do not check the box, the report does not include the address or title and that permission
-is not requested.
-
-The endpoint accepts reports only from the published Chrome extension and from Firefox
-extension origins, and it rate-limits them. Rows live in the same Cloudflare D1 database as
-uninstall feedback and are read only to find out what broke. The schema is in
+The endpoint accepts reports only from the published Chrome extension origin, and it
+rate-limits them. Rows live in a Cloudflare D1 database and are read only to find out what
+broke. The schema is in
 [`site/migrations/0002_capture_error_reports.sql`](site/migrations/0002_capture_error_reports.sql).
 
 ## Install and uninstall
 
-Your browser opens one page at each end of the extension's life: a welcome page at
-<https://openscreenshot.app/welcome> when you install it, and a feedback page at
-<https://openscreenshot.app/uninstall> when you remove it. Both addresses carry only the
-extension version and your UI language. Neither page sets cookies or runs analytics. The
-welcome and uninstall pages are not opened automatically on Firefox.
-
-The uninstall page has a feedback box. Nothing is sent until you press Send. What is stored
-is exactly four things: the text you wrote, the extension version from the address above,
-the language the page was shown in, and an email address only if you chose to type one so
-we can reply. Your IP address, browser, and referring page are never stored. The rows live
-in a Cloudflare D1 database owned by the project and are read only to find out what broke;
-the schema and this promise are in
-[`site/migrations/0001_feedback.sql`](site/migrations/0001_feedback.sql). If you would
-rather write to us directly, the page shows <support@openscreenshot.app>.
+One Frame does not open a welcome page on install or a feedback page on uninstall, and it
+does not run an install or exit survey.
 
 ## Third-party services
 
@@ -104,4 +86,4 @@ If this policy ever changes, the updated version will be published at <https://o
 
 ## Contact
 
-For questions about this privacy policy, open an issue on the [GitHub repository](https://github.com/sqhome-jin/OpenScreenShot/issues).
+For questions about this privacy policy, open an issue on the [GitHub repository](https://github.com/sqhome-jin/one-frame/issues).

@@ -1,7 +1,6 @@
 {
   "meta": {
-    "title": "路線圖 — One Frame",
-    "description": "One Frame 路線圖——這個開放原始碼 Chrome / Firefox 截圖擴充功能規劃中的功能與構想。一切保持 100% 本機：沒有伺服器、沒有帳號。"
+    "title": "路線圖 — One Frame"
   },
   "doc": {
     "label": "已推出與探索中",
@@ -304,11 +303,11 @@
     "heading": "決定接下來推出什麼。",
     "body": "大家要求什麼，就打造什麼。",
     "button": "建議一個功能",
-    "fine": "想自己動手做其中一項？歡迎 pull request。請見<a href=\"https://github.com/sqhome-jin/OpenScreenShot/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">貢獻指南</a>。"
+    "fine": "想自己動手做其中一項？歡迎 pull request。請見<a href=\"https://github.com/sqhome-jin/one-frame/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">貢獻指南</a>。"
   },
   "priorities": {
     "heading": "建議的下一步優先事項",
     "lead": "優先探索本機 OCR 與合併螢幕截圖。這些是需要使用者回饋驗證的構想，不是發布承諾。錄影方面，優先支援刪除錄影中間的片段。",
-    "guidance": "保持 Express 模式簡潔。將額外選項放在擷取設定、編輯工具或歷史記錄中，不增加預設擷取流程的步驟。新的擷取工作流程應支援 Chrome 和 Firefox；錄影能力仍取決於瀏覽器。"
+    "guidance": "Keep Express mode simple. Put additional choices in capture options, editor tools, or history without adding steps to the default capture flow. New screenshot workflows should support Chrome and Chromium; recording capabilities remain browser-dependent."
   }
 }

@@ -1,17 +1,14 @@
 {
   "meta": {
-    "title": "Documentation — One Frame",
-    "description": "Documentation d’One Frame. Comment installer l’extension Chrome open source, puis capturer, annoter et exporter des captures d’écran."
+    "title": "Documentation — One Frame"
   },
   "doc": {
     "label": "Installer · Capturer · Annoter · Exporter",
-    "heading": "Documentation",
-    "lead": "Comment installer et utiliser One Frame, l’extension open source de capture d’écran et d’annotation pour Chrome."
+    "heading": "Documentation"
   },
   "tocHead": "Sur cette page",
   "install": {
     "heading": "Installation",
-    "intro": "One Frame est disponible sur le Chrome Web Store.",
     "steps": [
       "Ouvrez la <a href=\"{storeUrl}\" target=\"_blank\" rel=\"noopener\">fiche One Frame</a> dans Chrome.",
       "Cliquez sur <strong>Ajouter à Chrome</strong>.",
@@ -102,7 +99,6 @@
   },
   "record": {
     "heading": "Enregistrer un onglet",
-    "intro": "L’enregistrement d’onglets est disponible dans la version Chrome ; la version Firefox ne prend en charge que les captures d’écran pour l’instant. Cliquez sur <strong>Enregistrer</strong> dans la fenêtre contextuelle pour ouvrir l’onglet d’enregistrement à côté de votre page. Pendant un enregistrement, appuyez sur <kbd>Alt+Shift+X</kbd> pour l’arrêter depuis n’importe quel onglet. Au premier enregistrement, Chrome affiche une demande d’autorisation pour la capture d’onglet.",
     "start": {
       "title": "Démarrer un enregistrement",
       "p1": "L’onglet d’enregistrement affiche une image de votre page et l’image en direct de votre caméra. Activez-y <strong>Micro</strong>, <strong>Audio onglet</strong> ou <strong>Webcam</strong> ; la demande d’autorisation du navigateur apparaît dans cet onglet. Faites glisser sur l’image pour n’enregistrer qu’une partie de la page, ou gardez <strong>Onglet entier</strong>. Cliquez sur <strong>Démarrer l’enregistrement</strong>, et One Frame passe à votre page.",

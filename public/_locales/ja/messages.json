@@ -3,10 +3,6 @@
     "message": "フルページ スクリーンショット & 画面録画 - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "フルページ スクリーンショット - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "ワンクリックでページ全体をスクリーンショット。オープンソース、100% プライベート、アカウント不要、アップロードなし。",
     "description": "Extension description shown in the Chrome Web Store and extensions page."
@@ -2473,9 +2469,6 @@
     "message": "スクリーンショットを仕上げています…",
     "description": "Capture overlay status."
   },
-  "firefoxScreenshotOnly": {
-    "message": "Firefoxではスクリーンショットの撮影と編集ができます。画面録画はChromeで利用できます。"
-  },
   "settingsKeyboardShortcuts": {
     "message": "キーボードショートカット"
   },
@@ -2508,12 +2501,6 @@
   },
   "settingsShortcutsReadError": {
     "message": "ショートカットを読み込めませんでした。このページに戻ると再試行します。"
-  },
-  "settingsFirefoxShortcutsHint": {
-    "message": "設定が直接開かない場合は、Firefox のアドオンマネージャー → 歯車メニュー → 拡張機能のショートカットキーの管理を選択してください。"
-  },
-  "settingsBrowserScreenshotShortcutsHint": {
-    "message": "閲覧中にスクリーンショットを撮影するショートカットです。キーの割り当てはブラウザーで管理します。"
   },
   "settingsStopRecording": {
     "message": "録画を停止"

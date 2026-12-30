@@ -3,10 +3,6 @@
     "message": "Screenshot pagina intera e registratore dello schermo - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "Screenshot pagina intera - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "Screenshot a pagina intera in un clic. Open source, 100% privato, senza account, senza upload.",
     "description": "Extension description shown in the Chrome Web Store and extensions page."
@@ -2473,9 +2469,6 @@
     "message": "Completamento dello screenshot…",
     "description": "Capture overlay status."
   },
-  "firefoxScreenshotOnly": {
-    "message": "Firefox supporta gli screenshot e la modifica delle immagini. La registrazione dello schermo è disponibile in Chrome."
-  },
   "settingsKeyboardShortcuts": {
     "message": "Scorciatoie da tastiera"
   },
@@ -2508,12 +2501,6 @@
   },
   "settingsShortcutsReadError": {
     "message": "Impossibile caricare le scorciatoie. Torna a questa pagina per riprovare."
-  },
-  "settingsFirefoxShortcutsHint": {
-    "message": "Se le impostazioni non si aprono direttamente, usa Gestione componenti aggiuntivi di Firefox → ingranaggio → Gestisci scorciatoie da tastiera."
-  },
-  "settingsBrowserScreenshotShortcutsHint": {
-    "message": "Queste scorciatoie acquisiscono schermate durante la navigazione. Le assegnazioni sono gestite dal browser."
   },
   "settingsStopRecording": {
     "message": "Interrompi registrazione"

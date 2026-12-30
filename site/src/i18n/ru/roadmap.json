@@ -1,7 +1,6 @@
 {
   "meta": {
-    "title": "Дорожная карта — One Frame",
-    "description": "Дорожная карта One Frame: запланированные функции и идеи для расширения Chrome / Firefox для скриншотов с открытым кодом. Всё остаётся 100% локальным: без серверов и аккаунтов."
+    "title": "Дорожная карта — One Frame"
   },
   "doc": {
     "label": "Готово и в проработке",
@@ -304,11 +303,11 @@
     "heading": "Повлияйте на то, что выйдет дальше.",
     "body": "Что люди просят, то и делается.",
     "button": "Предложить функцию",
-    "fine": "Хотите сделать что-то из этого сами? Пул-реквесты приветствуются. См. <a href=\"https://github.com/sqhome-jin/OpenScreenShot/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">руководство для участников</a>."
+    "fine": "Хотите сделать что-то из этого сами? Пул-реквесты приветствуются. См. <a href=\"https://github.com/sqhome-jin/one-frame/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">руководство для участников</a>."
   },
   "priorities": {
     "heading": "Предлагаемые следующие приоритеты",
     "lead": "В первую очередь изучить локальное распознавание текста и объединение снимков. Это гипотезы для проверки по отзывам пользователей, а не обязательства по выпуску. Для записи видео приоритетно удаление фрагментов из середины записи.",
-    "guidance": "Сохранить простоту режима Express. Дополнительные варианты размещать в параметрах захвата, инструментах редактора или истории, не добавляя шагов в основной сценарий. Новые сценарии работы со снимками должны поддерживать Chrome и Firefox; возможности записи видео зависят от браузера."
+    "guidance": "Keep Express mode simple. Put additional choices in capture options, editor tools, or history without adding steps to the default capture flow. New screenshot workflows should support Chrome and Chromium; recording capabilities remain browser-dependent."
   }
 }

@@ -94,7 +94,7 @@ export interface RailProps {
 export function Rail(props: RailProps) {
   const [progress, setProgress] = useState<ExportProgress | null>(null);
   const [deleteAfter, setDeleteAfter] = useState(false);
-  // Firefox's MediaRecorder writes WebM only, so it gets no picker at all.
+  // When MediaRecorder writes only WebM, no format picker is needed.
   const [mp4Available] = useState(() => canRecordMp4((t) => MediaRecorder.isTypeSupported(t)));
   const [videoFormat, setVideoFormat] = useState<VideoFormat>('webm');
   const [cancelArmed, setCancelArmed] = useState(false);

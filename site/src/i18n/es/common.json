@@ -8,14 +8,11 @@
     "roadmap": "Hoja de ruta",
     "github": "GitHub",
     "cloud": "Cloud",
-    "addToFirefox": "Añadir a Firefox",
-    "installForFirefox": "Añadir a Firefox",
     "installForChrome": "Añadir a Chrome",
     "sendToComputer": "Enviar al ordenador",
     "linkCopied": "Enlace copiado"
   },
   "footer": {
-    "tagline": "Capturas gratuitas y de código abierto para Chrome y Firefox.",
     "productHead": "Producto",
     "projectHead": "Proyecto",
     "docs": "Documentación",
@@ -28,9 +25,7 @@
     "languageLabel": "Idioma",
     "compare": "Comparativa"
   },
-  "meta": {
-    "ogDefaultAlt": "One Frame: capturas de página completa y anotaciones para Chrome y Firefox. Gratis y de código abierto, con procesamiento local."
-  },
+  "meta": {},
   "breadcrumbHome": "Inicio",
   "permissionTable": {
     "permission": "Permiso",

@@ -8,14 +8,11 @@
     "roadmap": "路線圖",
     "github": "GitHub",
     "cloud": "Cloud",
-    "addToFirefox": "加入 Firefox",
-    "installForFirefox": "加入 Firefox",
     "installForChrome": "加到 Chrome",
     "sendToComputer": "傳送到電腦",
     "linkCopied": "已複製連結"
   },
   "footer": {
-    "tagline": "適用於 Chrome 與 Firefox 的免費、開放原始碼截圖工具。",
     "productHead": "產品",
     "projectHead": "專案",
     "docs": "文件",
@@ -28,9 +25,7 @@
     "languageLabel": "語言",
     "compare": "比較"
   },
-  "meta": {
-    "ogDefaultAlt": "One Frame：適用於 Chrome 與 Firefox 的整頁截圖和註記工具。免費且開放原始碼，在本機處理。"
-  },
+  "meta": {},
   "breadcrumbHome": "首頁",
   "permissionTable": {
     "permission": "權限",

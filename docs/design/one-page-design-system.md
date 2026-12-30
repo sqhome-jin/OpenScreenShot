@@ -7,7 +7,7 @@
 
 - **品牌名**：`One Frame`（专名，各语言不翻译，见 `site/src/i18n/index.ts` 的 "Never translated" 规则）。
 - **语气**：冷静、直白、隐私优先；不使用感叹式营销文案、不出现评分/赞助/作者个人推广。
-- **固定写法**：`One Frame`、`Chrome`、`Firefox`、`MCP`、`Cloud`（独立专有托管服务）、`PNG`/`JPEG`/`PDF`。
+- **固定写法**：`One Frame`、`Chrome`、`Chromium`、`MCP`、`Cloud`（独立专有托管服务）、`PNG`/`JPEG`/`PDF`。
 - **Logo**：`media/brand-mark.svg` 是唯一源，`scripts/generate-icons.mjs` 内嵌同款 SVG 生成 16/48/128 与站点图标，`src/shared/BrandMark.tsx` 为内联组件。取景括号 + 朱红快门点 + 连续曲率 squircle 纸白底，亮/暗主题均用同一纸白底。
 
 ## 2. 色彩（macOS Sonoma/Sequoia 语义色，4.5:1 实测）
@@ -60,7 +60,7 @@
 3. 正文对比度 ≥4.5:1（`token-contrast.test.ts`，含 `color-mix()` 染色底），不得放宽测试。
 4. `--canvas-*`、`--swatch-*`、`--frame-*`、`src/editor/palette.ts` 色名固定。
 5. 文案全走 `chrome.i18n`；19 个 locale 键集一致；删键需同步全部 locale 与 `tests/unit/locales.test.ts`。
-6. **法律规定保留**：`LICENSE` 的 MIT 原版权声明；`PRIVACY.md` 权威政策 URL `https://openscreenshot.app/privacy/` 与 `support@openscreenshot.app`；错误报告端点 `https://openscreenshot.app/api/capture-errors`；Chrome 扩展 ID `jdobfadlejgpnkmmfhldkkkdmmnakaic` 与 Firefox add-on ID `one-frame@sqhome-jin.github.io`。
+6. **法律规定保留**：`LICENSE` 的 MIT 原版权声明；`PRIVACY.md` 权威政策 URL `https://openscreenshot.app/privacy/`；错误报告端点 `https://openscreenshot.app/api/capture-errors`；Chrome 扩展 ID `jdobfadlejgpnkmmfhldkkkdmmnakaic`。
 7. **数据兼容**：保留 `openscreenshot:*` 存储键前缀、IndexedDB 名称、`oss-` CSS 类名前缀与历史报告中的仓库 URL 引用；新独立条目只改用户可见品牌名、商店/npm 标识与视觉资产。
 8. 注入脚本为序列化自包含函数，禁止 `backdrop-filter`、禁止引用共享 CSS 变量。
 

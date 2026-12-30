@@ -26,8 +26,7 @@
     "body": "One Frame 不使用任何第三方分析、广告或数据处理服务。PDF 导出由扩展内置的小型写入器完成，因此导出 PDF 也不发出网络请求。"
   },
   "uninstall": {
-    "heading": "安装与卸载",
-    "body": "浏览器会在两端各打开一个页面：安装时是 openscreenshot.app/welcome，卸载时是 openscreenshot.app/uninstall。两个地址只带扩展版本和界面语言，不带页面网址、标题或截图。两个页面都不使用 Cookie 或分析。Firefox 不会自动打开这些页面。如果截图失败，弹出窗口可以发送一份可选的错误报告：在你按下发送之前什么都不会送出。只有勾选包含页面地址和标题时才会带上它们，查询字符串和片段会被去掉。卸载页的反馈框遵循同样的规则。"
+    "heading": "安装与卸载"
   },
   "changes": {
     "heading": "政策变更",
@@ -35,6 +34,6 @@
   },
   "contact": {
     "heading": "联系方式",
-    "body": "如对本政策有疑问，请在 <a href=\"https://github.com/sqhome-jin/OpenScreenShot/issues\" target=\"_blank\" rel=\"noopener\">GitHub 仓库</a>提交 issue。"
+    "body": "如对本政策有疑问，请在 <a href=\"https://github.com/sqhome-jin/one-frame/issues\" target=\"_blank\" rel=\"noopener\">GitHub 仓库</a>提交 issue。"
   }
 }

@@ -3,10 +3,6 @@
     "message": "Ganzseiten-Screenshot & Bildschirmrekorder - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "Ganzseiten-Screenshot - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "Ganzseiten-Screenshot mit einem Klick. Open Source, 100 % privat, kein Konto, kein Upload.",
     "description": "Extension description shown in the Chrome Web Store and extensions page."
@@ -2473,9 +2469,6 @@
     "message": "Screenshot wird fertiggestellt…",
     "description": "Capture overlay status."
   },
-  "firefoxScreenshotOnly": {
-    "message": "Firefox unterstützt Screenshots und Bildbearbeitung. Bildschirmaufnahmen sind in Chrome verfügbar."
-  },
   "settingsKeyboardShortcuts": {
     "message": "Tastenkürzel"
   },
@@ -2508,12 +2501,6 @@
   },
   "settingsShortcutsReadError": {
     "message": "Tastenkürzel konnten nicht geladen werden. Kehre zu dieser Seite zurück, um es erneut zu versuchen."
-  },
-  "settingsFirefoxShortcutsHint": {
-    "message": "Falls sich die Einstellungen nicht direkt öffnen: Firefox Add-ons-Verwaltung → Zahnrad → Tastenkombinationen von Erweiterungen verwalten."
-  },
-  "settingsBrowserScreenshotShortcutsHint": {
-    "message": "Diese Tastenkürzel erstellen Screenshots beim Surfen. Die Belegung wird vom Browser verwaltet."
   },
   "settingsStopRecording": {
     "message": "Aufnahme stoppen"

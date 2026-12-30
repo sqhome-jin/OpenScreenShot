@@ -1,13 +1,9 @@
 {
-  "meta": {
-    "title": "Screenshot a pagina intera per Chrome e Firefox — One Frame",
-    "description": "Cattura screenshot a pagina intera in Chrome e Firefox. Annotali e salvali come immagine o PDF, sul tuo dispositivo. Gratuito e open source. Nessun account richiesto."
-  },
+  "meta": {},
   "hero": {
     "note": "Gratuito e open source",
     "title1": "Screenshot a pagina intera.",
     "title2": "Tutto in locale. Privato. Facile da usare.",
-    "sub": "Cattura pagine in Chrome o Firefox. Aggiungi annotazioni, poi salva un’immagine o un PDF. Nessun account richiesto.",
     "viewOnGithub": "Vedi su GitHub",
     "tablistLabel": "Le schermate dell'estensione"
   },
@@ -41,7 +37,6 @@
   "proof": {
     "ariaLabel": "In numeri",
     "users": "{n} utenti sul Chrome Web Store",
-    "firefoxUsers": "{n} utenti su Firefox Add-ons",
     "npm": "{n} download su npm",
     "mit": "Licenza MIT",
     "offline": "Funziona offline"
@@ -145,7 +140,6 @@
         "title": "Modifica e salva",
         "body": "Aggiungi annotazioni, poi copia lo screenshot o salva un’immagine o un PDF. Le esportazioni non hanno filigrane."
       }
-    ],
-    "browsersFine": "Gli screenshot funzionano su Firefox per desktop, Chrome, Edge, Brave, Arc e altri browser Chromium. La registrazione è disponibile solo su Chrome."
+    ]
   }
 }

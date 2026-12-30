@@ -90,4 +90,4 @@ Die Navigation wartet auf `networkidle2` mit einem Timeout von 30 Sekunden. Der 
 
 Exit-Code 0 bedeutet, dass der Aufnahmebefehl durchgelaufen ist, 1 bedeutet einen Aufnahmefehler und 2 eine ungültige Verwendung oder ungültige Argumente nach der Prüfung. Nutze diese Codes beim Verketten von Befehlen und prüfe danach das Bild selbst.
 
-Für wiederholbare Artefakte lies [die Anleitung zu Aufnahmen in CI](/de/blog/screenshots-for-ci/). Für einen agentengesteuerten Ablauf siehe [die Anleitung zur MCP-Einrichtung](/de/blog/screenshot-mcp-server/). Der [CLI-Quellcode](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src) ist die Referenz für die verfügbaren Flags.
+Für wiederholbare Artefakte lies [die Anleitung zu Aufnahmen in CI](/de/blog/screenshots-for-ci/). Für einen agentengesteuerten Ablauf siehe [die Anleitung zur MCP-Einrichtung](/de/blog/screenshot-mcp-server/). Der [CLI-Quellcode](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src) ist die Referenz für die verfügbaren Flags.

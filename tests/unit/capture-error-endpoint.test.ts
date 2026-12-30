@@ -22,7 +22,6 @@ beforeEach(() => {
 });
 
 const CHROME_ORIGIN = 'chrome-extension://jdobfadlejgpnkmmfhldkkkdmmnakaic';
-const MOZ_ORIGIN = 'moz-extension://aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee';
 
 function post(body: unknown, headers: Record<string, string> = {}) {
   counter++;
@@ -102,13 +101,17 @@ describe('POST /api/capture-errors', () => {
     expect(otherChrome.status).toBe(403);
   });
 
-  it('accepts the published extension origins, rate limits, and rejects a missing origin', async () => {
-    expect((await worker.fetch(post({ message: 'ok' }, { Origin: MOZ_ORIGIN }), env)).status).toBe(
-      201,
-    );
+  it('accepts the published extension origin, rate limits, and rejects other origins', async () => {
     expect(
-      (await worker.fetch(post({ message: 'ok' }, { Origin: 'moz-extension://extension-id' }), env))
-        .status,
+      (
+        await worker.fetch(
+          post(
+            { message: 'ok' },
+            { Origin: 'moz-extension://aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee' },
+          ),
+          env,
+        )
+      ).status,
     ).toBe(403);
     const ip = '198.51.100.200';
     for (let i = 0; i < 5; i++) {

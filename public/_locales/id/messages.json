@@ -3,10 +3,6 @@
     "message": "Screenshot Halaman Penuh & Perekam Layar - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "Screenshot Halaman Penuh - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "Screenshot halaman penuh sekali klik. Open source, 100% privat, tanpa akun, tanpa unggahan.",
     "description": "Extension description shown in the Chrome Web Store and extensions page."

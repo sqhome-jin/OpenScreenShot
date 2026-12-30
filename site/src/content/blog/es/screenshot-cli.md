@@ -90,4 +90,4 @@ La navegación espera a `networkidle2` con un tiempo límite de 30 segundos. El 
 
 El código de salida 0 indica que el comando de captura terminó, 1 indica un fallo de captura y 2 indica un uso no válido o argumentos validados. Usa esos códigos al encadenar comandos y luego revisa la propia imagen.
 
-Para artefactos repetibles, lee [la guía de capturas en CI](/es/blog/screenshots-for-ci/). Para un flujo dirigido por un agente, consulta [la guía de configuración de MCP](/es/blog/screenshot-mcp-server/). El [código fuente de la CLI](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src) es la referencia de las opciones disponibles.
+Para artefactos repetibles, lee [la guía de capturas en CI](/es/blog/screenshots-for-ci/). Para un flujo dirigido por un agente, consulta [la guía de configuración de MCP](/es/blog/screenshot-mcp-server/). El [código fuente de la CLI](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src) es la referencia de las opciones disponibles.

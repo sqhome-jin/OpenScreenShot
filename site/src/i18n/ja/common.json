@@ -8,14 +8,11 @@
     "roadmap": "ロードマップ",
     "github": "GitHub",
     "cloud": "Cloud",
-    "addToFirefox": "Firefox に追加",
-    "installForFirefox": "Firefox に追加",
     "installForChrome": "Chrome に追加",
     "sendToComputer": "パソコンに送る",
     "linkCopied": "リンクをコピーしました"
   },
   "footer": {
-    "tagline": "Chrome・Firefox 向けの無料・オープンソースのスクリーンショットツール。",
     "productHead": "プロダクト",
     "projectHead": "プロジェクト",
     "docs": "ドキュメント",
@@ -28,9 +25,7 @@
     "languageLabel": "言語",
     "compare": "比較"
   },
-  "meta": {
-    "ogDefaultAlt": "One Frame: Chrome・Firefox 向けのページ全体のスクリーンショットと注釈。無料・オープンソースで、ローカルで処理します。"
-  },
+  "meta": {},
   "breadcrumbHome": "ホーム",
   "permissionTable": {
     "permission": "権限",

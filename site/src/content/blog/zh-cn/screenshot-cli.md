@@ -90,4 +90,4 @@ CHROME_PATH=/usr/bin/chromium pnpm dlx one-frame shot https://example.com --out 
 
 退出码 0 表示截图命令已完成，1 表示截图失败，2 表示用法无效或参数校验失败。串联命令时请使用这些退出码，然后检查图片本身。
 
-如需可重复的产物，请阅读 [CI 截图指南](/zh-cn/blog/screenshots-for-ci/)。如需由智能体驱动的流程，请参阅 [MCP 设置指南](/zh-cn/blog/screenshot-mcp-server/)。可用参数以 [CLI 源代码](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src)为准。
+如需可重复的产物，请阅读 [CI 截图指南](/zh-cn/blog/screenshots-for-ci/)。如需由智能体驱动的流程，请参阅 [MCP 设置指南](/zh-cn/blog/screenshot-mcp-server/)。可用参数以 [CLI 源代码](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src)为准。

@@ -168,7 +168,7 @@ export function App() {
       <div class="trust-strip" data-testid="trust-strip">
         <a
           class="trust-pill"
-          href="https://github.com/sqhome-jin/OpenScreenShot"
+          href="https://github.com/sqhome-jin/one-frame"
           target="_blank"
           rel="noreferrer"
         >

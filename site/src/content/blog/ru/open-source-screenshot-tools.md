@@ -27,7 +27,7 @@ One Frame — наш продукт. На этой странице сказан
 
 ## В браузере: One Frame
 
-[One Frame](https://github.com/sqhome-jin/OpenScreenShot) — расширение под лицензией MIT для [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) и [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). Оно снимает всю страницу, видимую часть, выделенную область или один элемент. Затем открывается редактор со стрелками, фигурами, текстом, номерами шагов, размытием и обрезкой, а экспорт возможен в PNG, JPEG, WebP или PDF. Съёмка и правка выполняются в вашем браузере, и расширение не загружает ваши скриншоты или записи. Каждый режим описан в [документации](/ru/docs/).
+[One Frame](https://github.com/sqhome-jin/one-frame) — расширение под лицензией MIT для [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) и [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). Оно снимает всю страницу, видимую часть, выделенную область или один элемент. Затем открывается редактор со стрелками, фигурами, текстом, номерами шагов, размытием и обрезкой, а экспорт возможен в PNG, JPEG, WebP или PDF. Съёмка и правка выполняются в вашем браузере, и расширение не загружает ваши скриншоты или записи. Каждый режим описан в [документации](/ru/docs/).
 
 Версия для Chrome также [записывает вкладку](/ru/docs/#record) с микрофоном, звуком вкладки и веб-камерой по желанию и экспортирует MP4 или WebM. Версия для Firefox только делает скриншоты.
 

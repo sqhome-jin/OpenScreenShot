@@ -90,4 +90,4 @@ CHROME_PATH=/usr/bin/chromium pnpm dlx one-frame shot https://example.com --out 
 
 結束代碼 0 表示擷取指令已完成，1 表示擷取失敗，2 表示用法無效或參數驗證失敗。串接指令時請使用這些代碼，然後再檢查圖片本身。
 
-如需可重現的產出檔，請閱讀 [CI 擷取指南](/zh-tw/blog/screenshots-for-ci/)。如果是由 AI 代理驅動的流程，請見 [MCP 設定指南](/zh-tw/blog/screenshot-mcp-server/)。可用的旗標以 [CLI 原始碼](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src)為準。
+如需可重現的產出檔，請閱讀 [CI 擷取指南](/zh-tw/blog/screenshots-for-ci/)。如果是由 AI 代理驅動的流程，請見 [MCP 設定指南](/zh-tw/blog/screenshot-mcp-server/)。可用的旗標以 [CLI 原始碼](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src)為準。

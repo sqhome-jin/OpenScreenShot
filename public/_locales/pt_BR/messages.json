@@ -3,10 +3,6 @@
     "message": "Captura de página inteira e gravador de tela - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "Captura de página inteira - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "Captura de página inteira em um clique. Código aberto, 100% privado, sem conta, sem uploads.",
     "description": "Extension description shown in the Chrome Web Store and extensions page."
@@ -2473,9 +2469,6 @@
     "message": "Finalizando captura…",
     "description": "Capture overlay status."
   },
-  "firefoxScreenshotOnly": {
-    "message": "O Firefox permite capturar e editar imagens da tela. A gravação de tela está disponível no Chrome."
-  },
   "settingsKeyboardShortcuts": {
     "message": "Atalhos de teclado"
   },
@@ -2508,12 +2501,6 @@
   },
   "settingsShortcutsReadError": {
     "message": "Não foi possível carregar os atalhos. Volte a esta página para tentar novamente."
-  },
-  "settingsFirefoxShortcutsHint": {
-    "message": "Se as configurações não abrirem diretamente, use o Gerenciador de extensões do Firefox → engrenagem → Gerenciar atalhos de extensões."
-  },
-  "settingsBrowserScreenshotShortcutsHint": {
-    "message": "Estes atalhos fazem capturas de tela durante a navegação. O navegador gerencia as combinações."
   },
   "settingsStopRecording": {
     "message": "Parar gravação"

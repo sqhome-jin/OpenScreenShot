@@ -19,13 +19,13 @@
   ],
   "homepage": "https://openscreenshot.app",
   "bugs": {
-    "url": "https://github.com/sqhome-jin/OpenScreenShot/issues"
+    "url": "https://github.com/sqhome-jin/one-frame/issues"
   },
   "license": "MIT",
   "author": "One Frame",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sqhome-jin/OpenScreenShot.git",
+    "url": "git+https://github.com/sqhome-jin/one-frame.git",
     "directory": "mcp"
   },
   "type": "module",

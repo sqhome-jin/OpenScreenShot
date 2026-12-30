@@ -1,13 +1,9 @@
 {
-  "meta": {
-    "title": "Ganzseiten-Screenshots für Chrome & Firefox — One Frame",
-    "description": "Nimm Ganzseiten-Screenshots in Chrome und Firefox auf. Füge Anmerkungen hinzu und speichere sie als Bild oder PDF – alles auf deinem Gerät. Kostenlos und Open Source. Kein Konto erforderlich."
-  },
+  "meta": {},
   "hero": {
     "note": "Kostenlos und Open Source",
     "title1": "Ganzseiten-Screenshots.",
     "title2": "Vollständig lokal. Privat. Einfach zu bedienen.",
-    "sub": "Nimm Seiten in Chrome oder Firefox auf. Füge Anmerkungen hinzu und speichere ein Bild oder PDF. Kein Konto erforderlich.",
     "viewOnGithub": "Auf GitHub ansehen",
     "tablistLabel": "Die Ansichten der Erweiterung"
   },
@@ -41,7 +37,6 @@
   "proof": {
     "ariaLabel": "In Zahlen",
     "users": "{n} Nutzer im Chrome Web Store",
-    "firefoxUsers": "{n} Nutzer bei Firefox Add-ons",
     "npm": "{n} Downloads auf npm",
     "mit": "MIT-lizenziert",
     "offline": "Funktioniert offline"
@@ -145,7 +140,6 @@
         "title": "Bearbeiten und speichern",
         "body": "Füge Anmerkungen hinzu und kopiere den Screenshot oder speichere ihn als Bild oder PDF. Exporte haben kein Wasserzeichen."
       }
-    ],
-    "browsersFine": "Screenshots funktionieren in Firefox für Desktop, Chrome, Edge, Brave, Arc und anderen Chromium-Browsern. Videoaufnahmen sind nur in Chrome verfügbar."
+    ]
   }
 }

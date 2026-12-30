@@ -1,7 +1,6 @@
 {
   "meta": {
-    "title": "Roadmap — One Frame",
-    "description": "One Frame-Roadmap — geplante Funktionen und Ideen für die Open-Source-Screenshot-Erweiterung für Chrome / Firefox. Alles bleibt 100 % lokal: keine Server, keine Konten."
+    "title": "Roadmap — One Frame"
   },
   "doc": {
     "label": "Ausgeliefert und in Prüfung",
@@ -304,11 +303,11 @@
     "heading": "Bestimme mit, was als Nächstes kommt.",
     "body": "Gebaut wird, wonach Leute fragen.",
     "button": "Funktion vorschlagen",
-    "fine": "Du willst eine davon selbst bauen? Pull Requests sind willkommen. Siehe den <a href=\"https://github.com/sqhome-jin/OpenScreenShot/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">Leitfaden zum Mitwirken</a>."
+    "fine": "Du willst eine davon selbst bauen? Pull Requests sind willkommen. Siehe den <a href=\"https://github.com/sqhome-jin/one-frame/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">Leitfaden zum Mitwirken</a>."
   },
   "priorities": {
     "heading": "Empfohlene nächste Prioritäten",
     "lead": "Zuerst lokale OCR und das Zusammenfügen von Screenshots erkunden. Diese Ideen sollen durch Nutzerfeedback geprüft werden und sind keine Release-Zusagen. Bei Aufnahmen hat das Entfernen von Abschnitten mitten im Video Vorrang.",
-    "guidance": "Der Express-Modus soll einfach bleiben. Zusätzliche Auswahlmöglichkeiten gehören in die Aufnahmeoptionen, Editor-Werkzeuge oder den Verlauf, ohne den Standardablauf zu verlängern. Neue Screenshot-Abläufe sollen Chrome und Firefox unterstützen; Aufnahmefunktionen bleiben browserabhängig."
+    "guidance": "Keep Express mode simple. Put additional choices in capture options, editor tools, or history without adding steps to the default capture flow. New screenshot workflows should support Chrome and Chromium; recording capabilities remain browser-dependent."
   }
 }

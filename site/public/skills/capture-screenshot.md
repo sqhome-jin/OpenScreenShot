@@ -40,4 +40,4 @@ Render the page on OpenScreenShot Cloud instead of the local Chrome. The URL and
 
 Redaction works in Cloud mode and needs PNG output. Docs: https://cloud.openscreenshot.app/docs
 
-Source: https://github.com/sqhome-jin/OpenScreenShot
+Source: https://github.com/sqhome-jin/one-frame

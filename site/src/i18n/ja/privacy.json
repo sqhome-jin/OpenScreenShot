@@ -26,8 +26,7 @@
     "body": "One Frame は、サードパーティの分析、広告、データ処理サービスを一切使用しません。PDF 書き出しは拡張機能に組み込まれた小さなライターが処理するため、PDF の書き出しでもネットワーク リクエストは発生しません。"
   },
   "uninstall": {
-    "heading": "インストールとアンインストール",
-    "body": "ブラウザは両端で 1 ページずつ開きます。インストール時は openscreenshot.app/welcome、削除時は openscreenshot.app/uninstall です。どちらのアドレスにも含まれるのはバージョンと表示言語だけです。ページの URL、タイトル、キャプチャは含まれません。Cookie も解析もありません。Firefox はこれらのページを自動では開きません。キャプチャに失敗すると、ポップアップから任意のエラー報告を送れます。送信を押すまで何も送られません。ページのアドレスとタイトルは、含めるにチェックしたときだけ送られ、クエリとフラグメントは除かれます。アンインストールページのフィードバック欄も、送信を押すまで何も送られません。"
+    "heading": "インストールとアンインストール"
   },
   "changes": {
     "heading": "本ポリシーの変更",
@@ -35,6 +34,6 @@
   },
   "contact": {
     "heading": "お問い合わせ",
-    "body": "本ポリシーに関する質問は、<a href=\"https://github.com/sqhome-jin/OpenScreenShot/issues\" target=\"_blank\" rel=\"noopener\">GitHub リポジトリ</a>で issue を開いてください。"
+    "body": "本ポリシーに関する質問は、<a href=\"https://github.com/sqhome-jin/one-frame/issues\" target=\"_blank\" rel=\"noopener\">GitHub リポジトリ</a>で issue を開いてください。"
   }
 }

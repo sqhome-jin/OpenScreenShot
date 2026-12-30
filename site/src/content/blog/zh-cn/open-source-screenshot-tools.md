@@ -27,7 +27,7 @@ One Frame 是我们的产品。本页会说明它不适合的情况，并且不�
 
 ## 浏览器中：One Frame
 
-[One Frame](https://github.com/sqhome-jin/OpenScreenShot) 是一款采用 MIT 许可证的扩展，适用于 [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) 和 [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/)。它可以截取整页、可见区域、选定区域或单个元素。然后它会打开一个带箭头、形状、文字、步骤编号、模糊和裁剪的编辑器，并导出 PNG、JPEG、WebP 或 PDF。截图和编辑都在你的浏览器中运行，扩展不会上传你的截图或录像。[文档](/zh-cn/docs/)介绍了每种模式。
+[One Frame](https://github.com/sqhome-jin/one-frame) 是一款采用 MIT 许可证的扩展，适用于 [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) 和 [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/)。它可以截取整页、可见区域、选定区域或单个元素。然后它会打开一个带箭头、形状、文字、步骤编号、模糊和裁剪的编辑器，并导出 PNG、JPEG、WebP 或 PDF。截图和编辑都在你的浏览器中运行，扩展不会上传你的截图或录像。[文档](/zh-cn/docs/)介绍了每种模式。
 
 Chrome 版还可以[录制标签页](/zh-cn/docs/#record)，可选择加入麦克风、标签页音频和摄像头，并导出 MP4 或 WebM。Firefox 版只能截图。
 

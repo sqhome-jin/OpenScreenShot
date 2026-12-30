@@ -1,17 +1,14 @@
 {
   "meta": {
-    "title": "Documentação — One Frame",
-    "description": "Documentação do One Frame. Como instalar a extensão de código aberto para Chrome e capturar, anotar e exportar capturas de tela."
+    "title": "Documentação — One Frame"
   },
   "doc": {
     "label": "Instalar · Capturar · Anotar · Exportar",
-    "heading": "Documentação",
-    "lead": "Como instalar e usar o One Frame, a extensão de código aberto de captura de tela e anotações para Chrome."
+    "heading": "Documentação"
   },
   "tocHead": "Nesta página",
   "install": {
     "heading": "Instalar",
-    "intro": "O One Frame está disponível na Chrome Web Store.",
     "steps": [
       "Abra a <a href=\"{storeUrl}\" target=\"_blank\" rel=\"noopener\">página do One Frame</a> no Chrome.",
       "Clique em <strong>Usar no Chrome</strong>.",
@@ -102,7 +99,6 @@
   },
   "record": {
     "heading": "Gravar uma aba",
-    "intro": "A gravação de abas está disponível na versão para Chrome; a versão para Firefox por enquanto só faz capturas de tela. Clique em <strong>Gravar</strong> no pop-up para abrir a aba de gravação ao lado da sua página. Durante uma gravação, pressione <kbd>Alt+Shift+X</kbd> para pará-la de qualquer aba. Na primeira gravação, o Chrome mostra um pedido de permissão para capturar a aba.",
     "start": {
       "title": "Iniciar uma gravação",
       "p1": "A aba de gravação mostra uma imagem da sua página e a imagem ao vivo da sua câmera. Ative ali <strong>Mic</strong>, <strong>Som da aba</strong> ou <strong>Webcam</strong>; o pedido de permissão do navegador aparece nessa aba. Arraste sobre a imagem para gravar só uma parte da página, ou mantenha <strong>Aba inteira</strong>. Clique em <strong>Iniciar gravação</strong> e o One Frame muda para a sua página.",

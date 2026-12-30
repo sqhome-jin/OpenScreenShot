@@ -1,17 +1,14 @@
 {
   "meta": {
-    "title": "Documentazione — One Frame",
-    "description": "Documentazione di One Frame. Come installare l'estensione Chrome open source e come catturare, annotare ed esportare screenshot."
+    "title": "Documentazione — One Frame"
   },
   "doc": {
     "label": "Installa · Cattura · Annota · Esporta",
-    "heading": "Documentazione",
-    "lead": "Come installare e usare One Frame, l'estensione open source per screenshot e annotazioni in Chrome."
+    "heading": "Documentazione"
   },
   "tocHead": "In questa pagina",
   "install": {
     "heading": "Installazione",
-    "intro": "One Frame è disponibile sul Chrome Web Store.",
     "steps": [
       "Apri la <a href=\"{storeUrl}\" target=\"_blank\" rel=\"noopener\">pagina di One Frame</a> sul Chrome Web Store.",
       "Clicca <strong>Aggiungi a Chrome</strong>.",
@@ -102,7 +99,6 @@
   },
   "record": {
     "heading": "Registra una scheda",
-    "intro": "La registrazione delle schede è disponibile nella versione per Chrome; la versione per Firefox per ora supporta solo gli screenshot. Fai clic su <strong>Registra</strong> nel popup per aprire la scheda di registrazione accanto alla pagina. Durante una registrazione, premi <kbd>Alt+Shift+X</kbd> per fermarla da qualsiasi scheda. La prima volta che registri, Chrome mostra una richiesta di autorizzazione per l’acquisizione della scheda.",
     "start": {
       "title": "Avvia una registrazione",
       "p1": "La scheda di registrazione mostra un’immagine della pagina e la vista dal vivo della fotocamera. Attiva lì <strong>Mic</strong>, <strong>Audio scheda</strong> o <strong>Webcam</strong>; la richiesta di autorizzazione del browser appare in quella scheda. Trascina sull’immagine per registrare solo una parte della pagina, oppure lascia <strong>Scheda intera</strong>. Fai clic su <strong>Avvia la registrazione</strong> e One Frame passa alla tua pagina.",

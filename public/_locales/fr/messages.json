@@ -3,10 +3,6 @@
     "message": "Capture pleine page et enregistreur d’écran - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "Capture pleine page - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "Capture d’écran pleine page en un clic. Open source, 100 % privé, sans compte, sans envoi.",
     "description": "Extension description shown in the Chrome Web Store and extensions page."
@@ -2473,9 +2469,6 @@
     "message": "Finalisation de la capture…",
     "description": "Capture overlay status."
   },
-  "firefoxScreenshotOnly": {
-    "message": "Firefox prend en charge les captures d’écran et leur modification. L’enregistrement vidéo est disponible dans Chrome."
-  },
   "settingsKeyboardShortcuts": {
     "message": "Raccourcis clavier"
   },
@@ -2508,12 +2501,6 @@
   },
   "settingsShortcutsReadError": {
     "message": "Impossible de charger les raccourcis. Revenez sur cette page pour réessayer."
-  },
-  "settingsFirefoxShortcutsHint": {
-    "message": "Si les paramètres ne s’ouvrent pas directement, utilisez le gestionnaire de modules de Firefox → engrenage → Gérer les raccourcis d’extensions."
-  },
-  "settingsBrowserScreenshotShortcutsHint": {
-    "message": "Ces raccourcis prennent des captures d’écran pendant la navigation. Le navigateur gère leur attribution."
   },
   "settingsStopRecording": {
     "message": "Arrêter l’enregistrement"

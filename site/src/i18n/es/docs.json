@@ -1,17 +1,14 @@
 {
   "meta": {
-    "title": "Documentación — One Frame",
-    "description": "Documentación de One Frame. Cómo instalar la extensión de Chrome de código abierto y capturar, anotar y exportar capturas de pantalla."
+    "title": "Documentación — One Frame"
   },
   "doc": {
     "label": "Instalar · Capturar · Anotar · Exportar",
-    "heading": "Documentación",
-    "lead": "Cómo instalar y usar One Frame, la extensión de capturas y anotaciones de código abierto para Chrome."
+    "heading": "Documentación"
   },
   "tocHead": "En esta página",
   "install": {
     "heading": "Instalación",
-    "intro": "One Frame está disponible en la Chrome Web Store.",
     "steps": [
       "Abre la <a href=\"{storeUrl}\" target=\"_blank\" rel=\"noopener\">ficha de One Frame</a> en Chrome.",
       "Haz clic en <strong>Añadir a Chrome</strong>.",
@@ -102,7 +99,6 @@
   },
   "record": {
     "heading": "Grabar una pestaña",
-    "intro": "La grabación de pestañas está disponible en la versión para Chrome; la versión para Firefox solo admite capturas de pantalla por ahora. Haz clic en <strong>Grabar</strong> en la ventana emergente para abrir la pestaña de grabación junto a tu página. Mientras se graba, pulsa <kbd>Alt+Shift+X</kbd> para detenerla desde cualquier pestaña. La primera vez que grabas, Chrome muestra un aviso de permiso para capturar la pestaña.",
     "start": {
       "title": "Iniciar una grabación",
       "p1": "La pestaña de grabación muestra una imagen de tu página y la vista en directo de tu cámara. Activa ahí <strong>Mic</strong>, <strong>Audio</strong> o <strong>Webcam</strong>; el aviso de permiso del navegador aparece en esa pestaña. Arrastra sobre la imagen para grabar solo una parte de la página, o deja <strong>Pestaña completa</strong>. Haz clic en <strong>Empezar a grabar</strong> y One Frame cambia a tu página.",

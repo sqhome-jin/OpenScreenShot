@@ -90,4 +90,4 @@ La navigazione aspetta `networkidle2` con un timeout di 30 secondi. Il comando a
 
 Il codice di uscita 0 indica che il comando di cattura è stato completato, 1 indica un errore di cattura e 2 indica un uso non valido o argomenti non validi. Usa questi codici quando concateni i comandi, poi controlla l’immagine stessa.
 
-Per artefatti ripetibili, leggi [la guida alla cattura in CI](/it/blog/screenshots-for-ci/). Per un flusso guidato da un agente, vedi [la guida alla configurazione MCP](/it/blog/screenshot-mcp-server/). Il [sorgente della CLI](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src) è il riferimento per i flag disponibili.
+Per artefatti ripetibili, leggi [la guida alla cattura in CI](/it/blog/screenshots-for-ci/). Per un flusso guidato da un agente, vedi [la guida alla configurazione MCP](/it/blog/screenshot-mcp-server/). Il [sorgente della CLI](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src) è il riferimento per i flag disponibili.

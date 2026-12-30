@@ -1,7 +1,7 @@
 ---
 import ChromeIcon from './ChromeIcon.astro';
 import { t, type Locale } from '../i18n';
-import { CHROME_STORE_URL, FIREFOX_STORE_URL } from '../lib/install';
+import { CHROME_STORE_URL } from '../lib/install';
 import { ICON_PATHS } from '../lib/icons';
 
 interface Props {
@@ -23,15 +23,6 @@ const iconSize = size === 'large' ? 22 : 18;
   >
     <ChromeIcon size={iconSize} />
     {c.nav.addToChrome}
-  </a>
-  <a
-    class="btn btn-ink install-primary install-firefox"
-    href={FIREFOX_STORE_URL}
-    target="_blank"
-    rel="noopener"
-  >
-    <img src="/assets/brands/firefox.svg" width={iconSize} height={iconSize} alt="" />
-    {c.nav.addToFirefox}
   </a>
   <button
     type="button"
@@ -94,10 +85,7 @@ const iconSize = size === 'large' ? 22 : 18;
   }
 
   .install-send,
-  :global(html[data-install-browser='chrome']) .install-firefox,
-  :global(html[data-install-browser='firefox']) .install-chrome,
-  :global(html[data-install-browser='mobile']) .install-chrome,
-  :global(html[data-install-browser='mobile']) .install-firefox {
+  :global(html[data-install-browser='mobile']) .install-chrome {
     display: none;
   }
 
@@ -114,7 +102,6 @@ const iconSize = size === 'large' ? 22 : 18;
   }
 
   :global(html[data-install-browser='chrome']) .install-options,
-  :global(html[data-install-browser='firefox']) .install-options,
   :global(html[data-install-browser='mobile']) .install-options {
     padding: 0;
     border: 0;

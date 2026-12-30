@@ -1,5 +1,5 @@
 import { CaptureReturn } from './CaptureReturn';
-import { IS_FIREFOX, RECORDING_SUPPORTED } from '../shared/browser';
+import { RECORDING_SUPPORTED } from '../shared/browser';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type {
   CaptureAction,
@@ -292,10 +292,6 @@ export function App() {
   async function submitCaptureError(event: Event): Promise<void> {
     event.preventDefault();
     if (!pendingCaptureError || reportState === 'sending') return;
-    if (includePage && !(await allowPageDetails())) {
-      setReportState('denied');
-      return;
-    }
     setReportState('sending');
     try {
       const response = await fetch('https://openscreenshot.app/api/capture-errors', {
@@ -877,7 +873,7 @@ export function App() {
         <SettingsView settings={settings} onChange={updateSettings} onSetup={() => goSetup()} />
       ) : (
         <>
-          {!IS_FIREFOX && <PinHint />}
+          <PinHint />
           {/* The delay sits with the modes it applies to, on the section's own
           line so it costs the popup no height. Settings holds the same row. */}
           <div class="section-head">
@@ -1061,9 +1057,7 @@ export function App() {
                 </div>
               ) : null}
             </>
-          ) : (
-            <p class="rec-trust-hint">{t('firefoxScreenshotOnly')}</p>
-          )}
+          ) : null}
 
           <div class="divider" />
 
@@ -1122,21 +1116,6 @@ export function App() {
 
 function pageAddressLabel(raw: string): string {
   return pageAddressForReport(raw) || '—';
-}
-
-async function allowPageDetails(): Promise<boolean> {
-  if (!IS_FIREFOX) return true;
-  const request = (
-    chrome.permissions as typeof chrome.permissions & {
-      request?: (options: { data_collection: string[] }) => Promise<boolean>;
-    }
-  ).request;
-  if (!request) return false;
-  try {
-    return await request({ data_collection: ['browsingActivity', 'websiteContent'] });
-  } catch {
-    return false;
-  }
 }
 
 function HistorySetting({

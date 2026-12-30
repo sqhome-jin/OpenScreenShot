@@ -42,7 +42,7 @@ One Frame также делает скриншоты. Клик по значку
 
 ## Как перейти
 
-1. Установите One Frame из [Chrome Web Store](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic). [Версия для Firefox](https://addons.mozilla.org/firefox/addon/one-frame/) делает только скриншоты.
+1. Install One Frame from the [Chrome Web Store](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic).
 2. Закрепите значок на панели инструментов.
 3. Нажмите **Запись** в окне расширения и примите запрос Chrome на захват вкладки. Запишите короткий дубль, затем нажмите **Экспорт**.
 4. Нажмите `Alt+Shift+X`, чтобы остановить запись с любой вкладки.

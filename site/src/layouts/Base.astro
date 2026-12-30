@@ -45,11 +45,9 @@ export interface Props {
    * same-page anchors only; sub-pages pass cross-page links.
    */
   navLinks?: NavLink[];
-  /** Quiet shell for post-uninstall feedback. */
-  minimal?: boolean;
 }
 
-const REPO_URL = 'https://github.com/sqhome-jin/OpenScreenShot';
+const REPO_URL = 'https://github.com/sqhome-jin/one-frame';
 const CLOUD_URL = 'https://cloud.openscreenshot.app/';
 
 const {
@@ -60,7 +58,6 @@ const {
   pageType = 'website',
   availableLocales = LOCALES,
   navLinks = [],
-  minimal = false,
 } = Astro.props;
 
 const c = t(locale, 'common');
@@ -135,13 +132,7 @@ const alternates = availableLocales.map((l) => ({
       const mobile =
         /Android|iPhone|iPad|iPod|Mobile/i.test(ua) ||
         (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-      document.documentElement.dataset.installBrowser = mobile
-        ? 'mobile'
-        : /Firefox\//i.test(ua)
-          ? 'firefox'
-          : /Chrome\/|Chromium\//i.test(ua)
-            ? 'chrome'
-            : 'both';
+      document.documentElement.dataset.installBrowser = mobile ? 'mobile' : 'chrome';
     </script>
 
     <slot name="head" />
@@ -154,7 +145,6 @@ const alternates = availableLocales.map((l) => ({
       class:list={[
         'site-head',
         {
-          'site-head-onboarding': Astro.slots.has('header-action'),
           'site-head-links': navLinks.length > 0,
         },
       ]}
@@ -164,7 +154,7 @@ const alternates = availableLocales.map((l) => ({
           <BrandMark size={24} />
           One Frame
         </a>
-        {!minimal && <ul class="nav-links">
+        <ul class="nav-links">
           {
             navLinks.map((link) => (
               <li>
@@ -179,12 +169,10 @@ const alternates = availableLocales.map((l) => ({
             ))
           }
           <li><a href={CLOUD_URL}>{c.nav.cloud}</a></li>
-          <li class:list={{ 'nav-install': !Astro.slots.has('header-action') }}>
-            <slot name="header-action">
-              <InstallButtons locale={locale} size="compact" />
-            </slot>
+          <li class="nav-install">
+            <InstallButtons locale={locale} size="compact" />
           </li>
-        </ul>}
+        </ul>
       </nav>
     </header>
 
@@ -192,7 +180,7 @@ const alternates = availableLocales.map((l) => ({
       <slot />
     </main>
 
-    {!minimal && <footer class="site-foot">
+    <footer class="site-foot">
       <div class="container-wide foot-grid">
         <div class="foot-brand-block">
           <p class="foot-brand">
@@ -237,11 +225,7 @@ const alternates = availableLocales.map((l) => ({
           ))
         }
       </nav>
-    </footer>}
-    {minimal && <footer class="quiet-foot">
-      <a href={localizePath(locale, '/privacy/')}>{c.footer.privacy}</a>
-    </footer>}
-
+    </footer>
     <slot name="body-end" />
 
     <script>
@@ -305,18 +289,6 @@ const alternates = availableLocales.map((l) => ({
     padding-block: var(--s-3);
   }
 
-  /* The welcome arrow points to the browser toolbar, so keep it at the
-   * viewport edge even when the site's content column is narrower. */
-  .site-head.site-head-onboarding .nav {
-    padding-inline: var(--s-5);
-  }
-
-  .site-head-onboarding .nav-links {
-    margin-left: auto;
-    min-width: 0;
-    max-width: 100%;
-  }
-
   .nav-brand {
     display: inline-flex;
     align-items: center;
@@ -348,13 +320,6 @@ const alternates = availableLocales.map((l) => ({
   .nav-links a:hover {
     color: var(--ink);
   }
-
-  .quiet-foot {
-    padding: var(--s-5);
-    text-align: center;
-    font-size: var(--fs-sm);
-  }
-  .quiet-foot a { color: var(--ink-3); }
 
   .site-foot {
     margin-top: var(--s-6);

@@ -90,4 +90,4 @@ CHROME_PATH=/usr/bin/chromium pnpm dlx one-frame shot https://example.com --out 
 
 終了コード 0 はキャプチャ コマンドが完了したこと、1 はキャプチャの失敗、2 は使い方の誤りまたは引数の検証エラーを示します。コマンドをつなげるときはこれらのコードを使い、そのうえで画像そのものを確認してください。
 
-繰り返し再現できる成果物については、[CI でのキャプチャ ガイド](/ja/blog/screenshots-for-ci/)をご覧ください。エージェントを使う手順については、[MCP のセットアップ ガイド](/ja/blog/screenshot-mcp-server/)をご覧ください。使えるフラグは [CLI のソース](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src)を参照してください。
+繰り返し再現できる成果物については、[CI でのキャプチャ ガイド](/ja/blog/screenshots-for-ci/)をご覧ください。エージェントを使う手順については、[MCP のセットアップ ガイド](/ja/blog/screenshot-mcp-server/)をご覧ください。使えるフラグは [CLI のソース](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src)を参照してください。

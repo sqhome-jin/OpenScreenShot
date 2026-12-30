@@ -1,17 +1,14 @@
 {
   "meta": {
-    "title": "문서 — One Frame",
-    "description": "One Frame 문서. 오픈 소스 Chrome 확장 프로그램을 설치하고 스크린샷을 캡처하고, 주석을 달고, 내보내는 방법."
+    "title": "문서 — One Frame"
   },
   "doc": {
     "label": "설치 · 캡처 · 주석 · 내보내기",
-    "heading": "문서",
-    "lead": "Chrome용 오픈 소스 스크린샷·주석 확장 프로그램 One Frame을 설치하고 사용하는 방법이에요."
+    "heading": "문서"
   },
   "tocHead": "이 페이지에서",
   "install": {
     "heading": "설치",
-    "intro": "One Frame은 Chrome 웹 스토어에서 받을 수 있어요.",
     "steps": [
       "Chrome에서 <a href=\"{storeUrl}\" target=\"_blank\" rel=\"noopener\">One Frame 페이지</a>를 여세요.",
       "<strong>Chrome에 추가</strong>를 클릭하세요.",
@@ -102,7 +99,6 @@
   },
   "record": {
     "heading": "탭 녹화",
-    "intro": "탭 녹화는 Chrome 버전에서 지원돼요. Firefox 버전은 지금은 스크린샷만 지원해요. 팝업에서 <strong>녹화</strong>를 클릭하면 페이지 옆에 녹화 탭이 열려요. 녹화 중에는 <kbd>Alt+Shift+X</kbd>를 눌러 어느 탭에서든 멈출 수 있어요. 처음 녹화할 때 Chrome이 탭 캡처 권한을 한 번 물어봐요.",
     "start": {
       "title": "녹화 시작",
       "p1": "녹화 탭에는 페이지 그림과 카메라 실시간 화면이 보여요. 거기서 <strong>마이크</strong>, <strong>탭 오디오</strong>, <strong>웹캠</strong>을 켜세요. 브라우저의 권한 요청은 그 탭에 나타나요. 그림 위를 드래그하면 페이지의 일부만 녹화하고, <strong>탭 전체</strong>를 그대로 둘 수도 있어요. <strong>녹화 시작</strong>을 클릭하면 One Frame이 페이지로 전환해요.",

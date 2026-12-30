@@ -19,7 +19,7 @@ export function pickRecorderMime(supported: (type: string) => boolean, audioOnly
   return candidates.find(supported) ?? '';
 }
 
-/** Whether this browser's MediaRecorder can write MP4 (Chrome 126+; not Firefox). */
+/** Whether the browser's MediaRecorder can write MP4 (Chrome 126+). */
 export function canRecordMp4(supported: (type: string) => boolean): boolean {
   return MP4_CANDIDATES.some(supported);
 }

@@ -147,8 +147,7 @@ input[type='checkbox'].switch:focus-visible {
   background: var(--surface-3);
   border: none;
 }
-/* Centres an 18px thumb on the 4px track: (4 - 18) / 2 = -7px. Firefox's
-   ::-moz-range-thumb centres on the track by default, needing no margin. */
+/* Centres an 18px thumb on the 4px track: (4 - 18) / 2 = -7px. */
 .range::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;

@@ -90,4 +90,4 @@ CHROME_PATH=/usr/bin/chromium pnpm dlx one-frame shot https://example.com --out 
 
 종료 코드 0은 캡처 명령이 완료되었음을, 1은 캡처 실패를, 2는 잘못된 사용법이나 유효성 검사에 걸린 인수를 뜻합니다. 명령을 연결할 때 이 코드를 사용하고, 그다음 이미지 자체를 검토하세요.
 
-반복 가능한 결과물이 필요하다면 [CI 캡처 가이드](/ko/blog/screenshots-for-ci/)를 읽어 보세요. 에이전트가 주도하는 작업 흐름은 [MCP 설정 가이드](/ko/blog/screenshot-mcp-server/)를 참고하세요. 사용 가능한 플래그는 [CLI 소스](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src)가 기준입니다.
+반복 가능한 결과물이 필요하다면 [CI 캡처 가이드](/ko/blog/screenshots-for-ci/)를 읽어 보세요. 에이전트가 주도하는 작업 흐름은 [MCP 설정 가이드](/ko/blog/screenshot-mcp-server/)를 참고하세요. 사용 가능한 플래그는 [CLI 소스](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src)가 기준입니다.

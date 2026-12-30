@@ -8,14 +8,11 @@
     "roadmap": "로드맵",
     "github": "GitHub",
     "cloud": "Cloud",
-    "addToFirefox": "Firefox에 추가",
-    "installForFirefox": "Firefox에 추가",
     "installForChrome": "Chrome에 추가",
     "sendToComputer": "컴퓨터로 보내기",
     "linkCopied": "링크를 복사했습니다"
   },
   "footer": {
-    "tagline": "Chrome과 Firefox용 무료 오픈 소스 스크린샷 도구.",
     "productHead": "제품",
     "projectHead": "프로젝트",
     "docs": "문서",
@@ -28,9 +25,7 @@
     "languageLabel": "언어",
     "compare": "비교"
   },
-  "meta": {
-    "ogDefaultAlt": "One Frame: Chrome과 Firefox용 전체 페이지 스크린샷 및 주석 도구. 무료 오픈 소스이며 로컬에서 처리합니다."
-  },
+  "meta": {},
   "breadcrumbHome": "홈",
   "permissionTable": {
     "permission": "권한",

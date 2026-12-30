@@ -26,8 +26,7 @@
     "body": "One Frame n’utilise aucun service tiers d’analytics, de publicité ou de traitement de données. L’export PDF repose sur un petit générateur intégré à l’extension : exporter un PDF ne fait donc aucune requête réseau non plus."
   },
   "uninstall": {
-    "heading": "Installation et désinstallation",
-    "body": "Le navigateur ouvre une page à chaque bout : openscreenshot.app/welcome à l’installation et openscreenshot.app/uninstall à la suppression. Les deux adresses ne transportent que la version et la langue d’interface. Aucune URL de page, aucun titre, aucune capture. Aucune des deux pages ne pose de cookies ni n’utilise d’analyse. Firefox n’ouvre pas ces pages automatiquement. Si une capture échoue, la fenêtre propose un rapport facultatif : rien n’est envoyé tant que vous n’appuyez pas sur Envoyer. L’adresse et le titre ne partent que si vous cochez la case, et la requête ainsi que le fragment sont retirés. La page de désinstallation a un champ de commentaire avec la même règle."
+    "heading": "Installation et désinstallation"
   },
   "changes": {
     "heading": "Modifications de cette politique",
@@ -35,6 +34,6 @@
   },
   "contact": {
     "heading": "Contact",
-    "body": "Pour toute question sur cette politique, ouvrez un ticket sur le <a href=\"https://github.com/sqhome-jin/OpenScreenShot/issues\" target=\"_blank\" rel=\"noopener\">dépôt GitHub</a>."
+    "body": "Pour toute question sur cette politique, ouvrez un ticket sur le <a href=\"https://github.com/sqhome-jin/one-frame/issues\" target=\"_blank\" rel=\"noopener\">dépôt GitHub</a>."
   }
 }

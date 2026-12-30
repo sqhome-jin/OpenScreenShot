@@ -1,7 +1,7 @@
 {
   "name": "one-frame",
   "version": "1.0.0",
-  "description": "Open-source screenshot tool for Chrome and Firefox — full-page, region, and visible-area capture with annotation and PDF export.",
+  "description": "Open-source screenshot tool for Chrome and Chromium \u2014 full-page, region, and visible-area capture with annotation and PDF export.",
   "license": "MIT",
   "type": "module",
   "private": true,
@@ -11,7 +11,7 @@
   "author": "One Frame",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sqhome-jin/OpenScreenShot"
+    "url": "https://github.com/sqhome-jin/one-frame"
   },
   "scripts": {
     "icons": "node scripts/generate-icons.mjs",
@@ -39,12 +39,7 @@
     "smoke:reflow": "node tests/browser/reflow-smoke.mjs",
     "smoke:setup": "node tests/browser/setup-smoke.mjs",
     "smoke:worker": "node tests/browser/worker-thumbnail-smoke.mjs",
-    "smoke:capture": "node tests/browser/capture-overlay-smoke.mjs",
-    "build:firefox": "pnpm run tokens && tsc --noEmit && vite build --mode firefox",
-    "dev:firefox": "vite --mode firefox",
-    "package:firefox": "pnpm run build:firefox && web-ext build --source-dir dist-firefox --artifacts-dir . --filename one-frame-firefox-v{version}.zip --overwrite-dest",
-    "lint:firefox": "web-ext lint --source-dir dist-firefox",
-    "source:firefox": "node scripts/package-firefox-source.mjs"
+    "smoke:capture": "node tests/browser/capture-overlay-smoke.mjs"
   },
   "dependencies": {
     "preact": "^10.29.8"
@@ -68,7 +63,6 @@
     "typescript-eslint": "^8.76.0",
     "vite": "^8.4.2",
     "vitest": "^5.1.2",
-    "web-ext": "^10.10.0",
     "wrangler": "^4.173.1"
   },
   "packageManager": "pnpm@10.33.0",

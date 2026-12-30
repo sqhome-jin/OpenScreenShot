@@ -90,4 +90,4 @@ La navigation attend `networkidle2` avec un délai d’expiration de 30 secondes
 
 Le code de sortie 0 indique que la commande de capture s’est terminée, 1 indique un échec de capture et 2 indique un usage invalide ou des arguments refusés à la validation. Utilisez ces codes pour enchaîner des commandes, puis examinez l’image elle-même.
 
-Pour des artefacts reproductibles, lisez [le guide de capture en CI](/fr/blog/screenshots-for-ci/). Pour un processus piloté par un agent, consultez [le guide de configuration MCP](/fr/blog/screenshot-mcp-server/). Le [code source de la CLI](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src) fait référence pour les options disponibles.
+Pour des artefacts reproductibles, lisez [le guide de capture en CI](/fr/blog/screenshots-for-ci/). Pour un processus piloté par un agent, consultez [le guide de configuration MCP](/fr/blog/screenshot-mcp-server/). Le [code source de la CLI](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src) fait référence pour les options disponibles.

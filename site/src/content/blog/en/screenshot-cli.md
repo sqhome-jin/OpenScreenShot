@@ -90,4 +90,4 @@ Navigation waits for `networkidle2` with a 30-second timeout. The current comman
 
 Exit code 0 indicates the capture command completed, 1 indicates a capture failure, and 2 indicates invalid usage or validated arguments. Use those codes when chaining commands, then review the image itself.
 
-For repeatable artifacts, read [the CI capture guide](/blog/screenshots-for-ci/). For an agent-driven workflow, see [the MCP setup guide](/blog/screenshot-mcp-server/). The [CLI source](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src) is the reference for the available flags.
+For repeatable artifacts, read [the CI capture guide](/blog/screenshots-for-ci/). For an agent-driven workflow, see [the MCP setup guide](/blog/screenshot-mcp-server/). The [CLI source](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src) is the reference for the available flags.

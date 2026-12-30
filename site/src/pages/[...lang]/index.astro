@@ -21,7 +21,7 @@ const locale = localeFromParams(Astro.params.lang);
 const d = t(locale, 'home');
 const homeFaq = getHomeFaq(locale);
 
-const REPO_URL = 'https://github.com/sqhome-jin/OpenScreenShot';
+const REPO_URL = 'https://github.com/sqhome-jin/one-frame';
 
 // The homepage nav is the reference's minimal pair: brand left, install pill
 // right, nothing between. Cross-page links live in the footer, which also
@@ -54,7 +54,6 @@ const quartet = quartetMeta.map((meta, i) => ({ ...meta, ...d.quartet[i] }));
 // The proof strip's live numbers sit inside translated sentences; each
 // sentence carries an {n} placeholder the <b data-stat> markup replaces.
 const [usersPre, usersPost] = d.proof.users.split('{n}');
-const [firefoxUsersPre, firefoxUsersPost] = d.proof.firefoxUsers.split('{n}');
 const [npmPre, npmPost] = d.proof.npm.split('{n}');
 // The Chrome Web Store stopped publishing the user count on 2026-10-24, so
 // the markup carries this count, set by hand on that date, until the live
@@ -112,9 +111,6 @@ if (faqLd.mainEntity.length !== homeFaq.length) {
   <section class="proof-strip" aria-label={d.proof.ariaLabel}>
     <ul class="container-wide proof">
       <li data-stat-item="users">{usersPre}<b data-stat="users">{cwsUsers}</b>{usersPost}</li>
-      <li data-stat-item="firefoxUsers" hidden>
-        {firefoxUsersPre}<b data-stat="firefoxUsers"></b>{firefoxUsersPost}
-      </li>
       <li>{d.proof.mit}</li>
       <li>{d.proof.offline}</li>
     </ul>

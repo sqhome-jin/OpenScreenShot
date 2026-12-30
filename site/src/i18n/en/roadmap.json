@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Roadmap — One Frame",
-    "description": "One Frame roadmap — planned features and ideas for the open-source Chrome / Firefox screenshot extension. Everything stays 100% local: no servers, no accounts."
+    "description": "One Frame roadmap — planned features and ideas for the open-source Chrome screenshot extension. Everything stays 100% local: no servers, no accounts."
   },
   "doc": {
     "label": "Shipped and exploring",
@@ -304,11 +304,11 @@
     "heading": "Shape what ships next.",
     "body": "What people ask for is what gets built.",
     "button": "Suggest a feature",
-    "fine": "Want to build one of these? Pull requests are welcome. See the <a href=\"https://github.com/sqhome-jin/OpenScreenShot/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">contributing guide</a>."
+    "fine": "Want to build one of these? Pull requests are welcome. See the <a href=\"https://github.com/sqhome-jin/one-frame/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">contributing guide</a>."
   },
   "priorities": {
     "heading": "Suggested next priorities",
     "lead": "Explore local OCR and combining screenshots first. These are hypotheses to validate with user feedback, not release commitments. For recording, prioritize removing sections from the middle of a take.",
-    "guidance": "Keep Express mode simple. Put additional choices in capture options, editor tools, or history without adding steps to the default capture flow. New screenshot workflows should support Chrome and Firefox; recording capabilities remain browser-dependent."
+    "guidance": "Keep Express mode simple. Put additional choices in capture options, editor tools, or history without adding steps to the default capture flow. New screenshot workflows should support Chrome and Chromium; recording capabilities remain browser-dependent."
   }
 }

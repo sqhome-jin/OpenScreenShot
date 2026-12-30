@@ -27,7 +27,7 @@ Nessuno di questi strumenti funziona su Android o iOS. Un’estensione del brows
 
 ## Nel browser: One Frame
 
-[One Frame](https://github.com/sqhome-jin/OpenScreenShot) è un’estensione con licenza MIT per [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) e [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). Cattura una pagina intera, l’area visibile, una regione selezionata o un singolo elemento. Poi apre un editor con frecce, forme, testo, numeri dei passi, sfocatura e ritaglio, ed esporta in PNG, JPEG, WebP o PDF. Cattura e modifica avvengono nel tuo browser, e l’estensione non carica online i tuoi screenshot o le tue registrazioni. La [documentazione](/it/docs/) copre ogni modalità.
+[One Frame](https://github.com/sqhome-jin/one-frame) è un’estensione con licenza MIT per [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) e [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). Cattura una pagina intera, l’area visibile, una regione selezionata o un singolo elemento. Poi apre un editor con frecce, forme, testo, numeri dei passi, sfocatura e ritaglio, ed esporta in PNG, JPEG, WebP o PDF. Cattura e modifica avvengono nel tuo browser, e l’estensione non carica online i tuoi screenshot o le tue registrazioni. La [documentazione](/it/docs/) copre ogni modalità.
 
 La versione per Chrome può anche [registrare una scheda](/it/docs/#record) con microfono, audio della scheda e webcam facoltativi, ed esporta in MP4 o WebM. La versione per Firefox fa solo screenshot.
 

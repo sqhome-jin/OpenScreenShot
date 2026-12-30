@@ -27,7 +27,7 @@ Nenhuma dessas ferramentas funciona no Android ou no iOS. Uma extensão de naveg
 
 ## No navegador: One Frame
 
-O [One Frame](https://github.com/sqhome-jin/OpenScreenShot) é uma extensão com licença MIT para [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) e [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). Ele captura uma página inteira, a área visível, uma região selecionada ou um elemento. Depois, abre um editor com setas, formas, texto, números de passo, desfoque e recorte, e exporta PNG, JPEG, WebP ou PDF. A captura e a edição são executadas no seu navegador, e a extensão não envia suas capturas ou gravações para servidores. A [documentação](/pt-br/docs/) explica cada modo.
+O [One Frame](https://github.com/sqhome-jin/one-frame) é uma extensão com licença MIT para [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) e [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). Ele captura uma página inteira, a área visível, uma região selecionada ou um elemento. Depois, abre um editor com setas, formas, texto, números de passo, desfoque e recorte, e exporta PNG, JPEG, WebP ou PDF. A captura e a edição são executadas no seu navegador, e a extensão não envia suas capturas ou gravações para servidores. A [documentação](/pt-br/docs/) explica cada modo.
 
 A versão para Chrome também [grava uma aba](/pt-br/docs/#record) com microfone, som da aba e webcam opcionais, e exporta MP4 ou WebM. A versão para Firefox só faz capturas de tela.
 

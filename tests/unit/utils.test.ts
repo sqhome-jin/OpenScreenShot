@@ -215,19 +215,16 @@ describe('normalizeCaptureAction', () => {
   });
 });
 
-describe('Firefox protected pages', () => {
+describe('protected pages', () => {
   it.each([
+    'chrome://extensions',
+    'chrome-extension://id/editor.html',
     'moz-extension://id/editor.html',
-    'https://addons.mozilla.org/en-US/firefox/',
-    'https://accounts.firefox.com/',
+    'https://chromewebstore.google.com/detail/example',
   ])('rejects %s before injection', (url) => {
-    expect(isProtectedUrl(url, true)).toBe(true);
+    expect(isProtectedUrl(url)).toBe(true);
   });
-  it('allows Mozilla websites in Chrome', () => {
-    expect(isProtectedUrl('https://addons.mozilla.org/', false)).toBe(false);
-    expect(isProtectedUrl('https://accounts.firefox.com/', false)).toBe(false);
-  });
-  it('allows an ordinary page mentioning Mozilla', () => {
-    expect(isProtectedUrl('https://example.com/?next=https://addons.mozilla.org')).toBe(false);
+  it('allows an ordinary page', () => {
+    expect(isProtectedUrl('https://example.com/')).toBe(false);
   });
 });

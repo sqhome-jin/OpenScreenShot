@@ -90,4 +90,4 @@ CHROME_PATH=/usr/bin/chromium pnpm dlx one-frame shot https://example.com --out 
 
 Код выхода 0 означает, что команда съёмки завершилась, 1 — ошибку съёмки, 2 — неверное использование или ошибку проверки аргументов. Используйте эти коды при объединении команд в цепочку, а затем проверьте само изображение.
 
-Для воспроизводимых артефактов прочитайте [руководство по съёмке в CI](/ru/blog/screenshots-for-ci/). Для процесса с агентом см. [руководство по настройке MCP](/ru/blog/screenshot-mcp-server/). Справочник по доступным флагам — [исходный код CLI](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src).
+Для воспроизводимых артефактов прочитайте [руководство по съёмке в CI](/ru/blog/screenshots-for-ci/). Для процесса с агентом см. [руководство по настройке MCP](/ru/blog/screenshot-mcp-server/). Справочник по доступным флагам — [исходный код CLI](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src).

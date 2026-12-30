@@ -1,17 +1,14 @@
 {
   "meta": {
-    "title": "文档 — One Frame",
-    "description": "One Frame 文档。如何安装这款开源 Chrome 扩展，以及如何截取、标注和导出截图。"
+    "title": "文档 — One Frame"
   },
   "doc": {
     "label": "安装 · 截图 · 标注 · 导出",
-    "heading": "文档",
-    "lead": "如何安装和使用 One Frame——开源的 Chrome 截图与标注扩展。"
+    "heading": "文档"
   },
   "tocHead": "本页目录",
   "install": {
     "heading": "安装",
-    "intro": "One Frame 已上架 Chrome 应用商店。",
     "steps": [
       "在 Chrome 中打开 <a href=\"{storeUrl}\" target=\"_blank\" rel=\"noopener\">One Frame 商店页面</a>。",
       "点击<strong>添加至 Chrome</strong>。",
@@ -102,7 +99,6 @@
   },
   "record": {
     "heading": "录制标签页",
-    "intro": "Chrome 版支持录制标签页；Firefox 版目前只支持截图。点击弹出窗口中的<strong>录屏</strong>，会在页面旁打开录制标签页。录制进行时，在任何标签页按 <kbd>Alt+Shift+X</kbd> 都能停止。第一次录制时，Chrome 会请求一次标签页捕获权限。",
     "start": {
       "title": "开始录制",
       "p1": "录制标签页会显示页面的图片和摄像头的实时画面。在那里打开<strong>麦克风</strong>、<strong>标签页音频</strong>或<strong>摄像头</strong>；浏览器自己的权限请求会出现在该标签页中。在图片上拖动可以只录制页面的一部分，也可以保留<strong>整个标签页</strong>。点击<strong>开始录制</strong>，One Frame 会切换到你的页面。",

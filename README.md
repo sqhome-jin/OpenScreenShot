@@ -6,11 +6,11 @@
 
 **The whole page. One click. Yours to keep.**
 
-Open-source full-page screenshot and tab recording extension for Chrome and Firefox.
+Open-source full-page screenshot and tab recording extension for Chrome and Chromium browsers.
 Capture, annotate, blur, and export as PNG, JPEG, WebP, or PDF. Everything runs on your
 device — no account, no uploads, no telemetry.
 
-[![CI](https://github.com/sqhome-jin/OpenScreenShot/actions/workflows/ci.yml/badge.svg)](https://github.com/sqhome-jin/OpenScreenShot/actions/workflows/ci.yml) [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/jdobfadlejgpnkmmfhldkkkdmmnakaic?label=Chrome&color=4285F4)](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) [![Firefox Add-ons](https://img.shields.io/amo/v/one-frame?label=Firefox&color=FF7139)](https://addons.mozilla.org/firefox/addon/one-frame/) [![License](https://img.shields.io/badge/license-MIT-1B1A17)](./LICENSE)
+[![CI](https://github.com/sqhome-jin/one-frame/actions/workflows/ci.yml/badge.svg)](https://github.com/sqhome-jin/one-frame/actions/workflows/ci.yml) [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/jdobfadlejgpnkmmfhldkkkdmmnakaic?label=Chrome&color=4285F4)](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) [![License](https://img.shields.io/badge/license-MIT-1B1A17)](./LICENSE)
 
 <br />
 
@@ -27,15 +27,6 @@ device — no account, no uploads, no telemetry.
 </a><br />
 <sub>Chrome 116+ · Edge · Brave · Arc · Chromium</sub>
 </td>
-<td align="center" width="280">
-<a href="https://addons.mozilla.org/firefox/addon/one-frame/">
-<img src="site/public/assets/brands/firefox.svg" alt="Firefox" width="24" height="24" /><br />
-<strong>Add to Firefox</strong>
-</a><br />
-<sub>Firefox for desktop 140+</sub>
-</td>
-</tr>
-<tr>
 <td align="center" width="280">
 <a href="#cli--mcp">
 <img src="site/public/assets/brands/claude.svg" alt="Claude" width="24" height="24" />
@@ -60,13 +51,13 @@ device — no account, no uploads, no telemetry.
 </table>
 
 [Website](https://openscreenshot.app) · [Docs](https://openscreenshot.app/docs/) ·
-[Roadmap](./ROADMAP.md) · [Report a bug](https://github.com/sqhome-jin/OpenScreenShot/issues)
+[Roadmap](./ROADMAP.md) · [Report a bug](https://github.com/sqhome-jin/one-frame/issues)
 
 <br />
 
 <img src="media/hero.jpg" alt="The One Frame popup open over a web page in Chrome, and beside it the full-page PNG of that page, from the header to the footer" width="860" />
 
-<sub>Chrome preview. Screenshot capture and editing are also available in Firefox.</sub>
+<sub>One Frame in Chrome.</sub>
 
 </div>
 
@@ -81,19 +72,12 @@ device — no account, no uploads, no telemetry.
 - **Built-in editor** — arrows, shapes, text, numbered steps, spotlight, highlighter, crop,
   and draggable stitch seams for aligning overlapping tiles, with full undo.
 - **Redaction** — soft blur, mosaic, or opaque fill before you share a capture.
-- **Tab recording (Chrome)** — auto-zoom at your clicks, optional mic and webcam, area
-  selection, trim, and WebM export. Recording controls stay out of the video.
+- **Tab recording** — auto-zoom at your clicks, optional mic and webcam, area selection,
+  trim, and WebM or MP4 export. Recording controls stay out of the video.
 - **Local exports** — PNG, JPEG, WebP, multi-page PDF, or copy straight to the clipboard.
   Up to 12 recent captures can be kept in local history.
 - **Automation** — a separate optional CLI and local MCP server for terminals, CI, and AI
   agents ([details](#cli--mcp)).
-
-|                                              | Chrome & Chromium (116+) | Firefox desktop (140+) |
-| -------------------------------------------- | ------------------------ | ---------------------- |
-| Full-page, visible, region & element capture | ✓                        | ✓                      |
-| Annotations, redaction & local history       | ✓                        | ✓                      |
-| Image, PDF & clipboard export                | ✓                        | ✓                      |
-| Tab recording, auto-zoom, trim               | ✓                        | Not available          |
 
 Edge, Brave, Arc, and other Chromium browsers can install the Chrome build. Screen-wide
 color picking and floating capture windows appear only when the browser supports them.
@@ -104,8 +88,7 @@ The full tour, every setting, and browser guides live in the
 ## Quick start
 
 1. **Install** from the [Chrome Web Store](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic)
-   or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/one-frame/) and pin
-   the extension to the toolbar.
+   and pin the extension to the toolbar.
 2. **Click the icon** to capture the whole page. Right-click the page for visible-area and
    region capture, or use a shortcut.
 3. **Edit and share** — annotate, redact, copy to the clipboard, or save an image or PDF.
@@ -113,12 +96,12 @@ The full tour, every setting, and browser guides live in the
 With **Express mode** on (the default), one click captures the whole page and opens the
 editor. Turn it off in settings to choose the capture mode each time.
 
-| Shortcut (macOS / Windows & Linux) | Action                              |
-| ---------------------------------- | ----------------------------------- |
-| `⌘⇧S` / `Ctrl+Shift+S`             | Capture full page                   |
-| `Alt+Shift+V`                      | Capture visible area                |
-| `⌘⇧E` / `Ctrl+Shift+E`             | Capture selected region             |
-| `Alt+Shift+X`                      | Stop the current recording (Chrome) |
+| Shortcut (macOS / Windows & Linux) | Action                     |
+| ---------------------------------- | -------------------------- |
+| `⌘⇧S` / `Ctrl+Shift+S`             | Capture full page          |
+| `Alt+Shift+V`                      | Capture visible area       |
+| `⌘⇧E` / `Ctrl+Shift+E`             | Capture selected region    |
+| `Alt+Shift+X`                      | Stop the current recording |
 
 Element capture: hover over an element to highlight it, use `↑` / `↓` for a larger or
 smaller area and `←` / `→` to move between elements, then click or press `Enter` to
@@ -135,7 +118,6 @@ export or delete them.
 Data can leave your device only when you choose to send it:
 
 - An **error report** you review and send from the popup after a failed capture.
-- **Uninstall feedback** you type and send on the uninstall page.
 - A **Cloud capture** if you explicitly opt into the separate hosted API with the CLI or
   MCP server.
 
@@ -147,21 +129,17 @@ The authoritative policy is [PRIVACY.md](./PRIVACY.md) and
 
 <br />
 
-| Permission                       | Why                                                                                                                                         | Browser          |
-| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
-| `activeTab`                      | Access the current tab only when you click the extension, use a shortcut, or pick a capture from the right-click menu                       | Chrome & Firefox |
-| `scripting`                      | Inject on-demand functions for scroll-and-stitch, element and region selection, quick-mode clipboard write, and the recording click tracker | Chrome & Firefox |
-| `storage` (+ `unlimitedStorage`) | Settings, last region rect, editing drafts, a parked Record click, and local capture history                                                | Chrome & Firefox |
-| `downloads`                      | Save exports, quick-mode captures, and recording exports to your Downloads folder                                                           | Chrome & Firefox |
-| `contextMenus`                   | Add one capture submenu to the page right-click menu                                                                                        | Chrome & Firefox |
-| `clipboardWrite`                 | Copy a screenshot from the editor or quick mode; it never reads the clipboard                                                               | Chrome & Firefox |
-| `offscreen`                      | Run the recording engine in a hidden document (`MediaRecorder` and IndexedDB chunk writes need a page context)                              | Chrome only      |
-| `tabCapture` (optional)          | Requested once at your first recording; every recording after that starts in one click                                                      | Chrome only      |
-| `<all_urls>` (optional host)     | Only if you turn on "Record across sites" — keeps click tracking alive across origins during a recording                                    | Chrome only      |
-
-Firefox also declares `data_collection_permissions` with `required: ['none']` and
-`optional: ['browsingActivity', 'websiteContent']` for the error report with a page
-address; those are requested only if you check that box and press Send.
+| Permission                       | Why                                                                                                                                         |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `activeTab`                      | Access the current tab only when you click the extension, use a shortcut, or pick a capture from the right-click menu                       |
+| `scripting`                      | Inject on-demand functions for scroll-and-stitch, element and region selection, quick-mode clipboard write, and the recording click tracker |
+| `storage` (+ `unlimitedStorage`) | Settings, last region rect, editing drafts, a parked Record click, and local capture history                                                |
+| `downloads`                      | Save exports, quick-mode captures, and recording exports to your Downloads folder                                                           |
+| `contextMenus`                   | Add one capture submenu to the page right-click menu                                                                                        |
+| `clipboardWrite`                 | Copy a screenshot from the editor or quick mode; it never reads the clipboard                                                               |
+| `offscreen`                      | Run the recording engine in a hidden document (`MediaRecorder` and IndexedDB chunk writes need a page context)                              |
+| `tabCapture` (optional)          | Requested once at your first recording; every recording after that starts in one click                                                      |
+| `<all_urls>` (optional host)     | Only if you turn on "Record across sites" — keeps click tracking alive across origins during a recording                                    |
 
 </details>
 
@@ -176,24 +154,19 @@ pnpm install --frozen-lockfile
 pnpm run icons
 ```
 
-|              | Chrome                                                                   | Firefox                                                                                         |
-| ------------ | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| Develop      | `pnpm run dev`                                                           | `pnpm run dev:firefox`                                                                          |
-| Build        | `pnpm run build`                                                         | `pnpm run build:firefox`                                                                        |
-| Package      | `pnpm run package`                                                       | `pnpm run package:firefox`                                                                      |
-| Load locally | `chrome://extensions` → **Developer mode** → **Load unpacked** → `dist/` | `about:debugging` → **This Firefox** → **Load Temporary Add-on** → `dist-firefox/manifest.json` |
+|              | Chrome                                                                   |
+| ------------ | ------------------------------------------------------------------------ |
+| Develop      | `pnpm run dev`                                                           |
+| Build        | `pnpm run build`                                                         |
+| Package      | `pnpm run package`                                                       |
+| Load locally | `chrome://extensions` → **Developer mode** → **Load unpacked** → `dist/` |
 
 ```bash
 pnpm typecheck
 pnpm lint
 pnpm test
 pnpm format:check
-pnpm lint:firefox   # validate dist-firefox/ after building
 ```
-
-The [Firefox release guide](release/firefox/README.md) covers reviewer source archives,
-verification, and automated Mozilla submissions. Tagged releases have separate Chrome
-and Firefox workflows; store review determines when each update becomes available.
 
 For the website, use `pnpm site:dev`; a push to `main` deploys it via Cloudflare Workers
 Builds. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the contribution workflow.

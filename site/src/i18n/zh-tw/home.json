@@ -1,13 +1,9 @@
 {
-  "meta": {
-    "title": "Chrome 與 Firefox 整頁截圖 — One Frame",
-    "description": "在 Chrome 與 Firefox 中擷取整頁截圖，加入註記並儲存為圖片或 PDF。所有處理都在你的裝置上完成。免費且開放原始碼，無需帳號。"
-  },
+  "meta": {},
   "hero": {
     "note": "免費且開放原始碼",
     "title1": "整頁截圖。",
     "title2": "完全在本機處理。保護隱私。簡單易用。",
-    "sub": "在 Chrome 或 Firefox 中擷取頁面，加入註記後儲存為圖片或 PDF。無需帳號。",
     "viewOnGithub": "在 GitHub 上查看",
     "tablistLabel": "擴充功能的畫面"
   },
@@ -41,7 +37,6 @@
   "proof": {
     "ariaLabel": "數字會說話",
     "users": "Chrome 線上應用程式商店 {n} 位使用者",
-    "firefoxUsers": "Firefox Add-ons {n} 位使用者",
     "npm": "npm {n} 次下載",
     "mit": "MIT 授權",
     "offline": "可離線使用"
@@ -145,7 +140,6 @@
         "title": "編輯並儲存",
         "body": "加入註記後，複製截圖或儲存為圖片或 PDF。匯出檔案沒有浮水印。"
       }
-    ],
-    "browsersFine": "擷取畫面支援桌面版 Firefox、Chrome、Edge、Brave、Arc 及其他 Chromium 瀏覽器。錄影僅支援 Chrome。"
+    ]
   }
 }

@@ -1,13 +1,9 @@
 {
-  "meta": {
-    "title": "Captures de page entière pour Chrome et Firefox — One Frame",
-    "description": "Capturez des pages entières dans Chrome et Firefox. Annotez-les et enregistrez-les en image ou en PDF, sur votre appareil. Gratuit et open source. Aucun compte requis."
-  },
+  "meta": {},
   "hero": {
     "note": "Gratuit et open source",
     "title1": "Captures de page entière.",
     "title2": "Tout en local. Confidentiel. Simple à utiliser.",
-    "sub": "Capturez des pages dans Chrome ou Firefox. Ajoutez des annotations, puis enregistrez une image ou un PDF. Aucun compte requis.",
     "viewOnGithub": "Voir sur GitHub",
     "tablistLabel": "Les écrans de l’extension"
   },
@@ -41,7 +37,6 @@
   "proof": {
     "ariaLabel": "En chiffres",
     "users": "{n} utilisateurs sur le Chrome Web Store",
-    "firefoxUsers": "{n} utilisateurs sur Firefox Add-ons",
     "npm": "{n} téléchargements sur npm",
     "mit": "Licence MIT",
     "offline": "Fonctionne hors ligne"
@@ -145,7 +140,6 @@
         "title": "Modifiez et enregistrez",
         "body": "Ajoutez des annotations, puis copiez la capture ou enregistrez une image ou un PDF. Les exports sont sans filigrane."
       }
-    ],
-    "browsersFine": "Les captures fonctionnent sur Firefox pour ordinateur, Chrome, Edge, Brave, Arc et les autres navigateurs Chromium. L’enregistrement vidéo est réservé à Chrome."
+    ]
   }
 }

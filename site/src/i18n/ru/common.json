@@ -8,14 +8,11 @@
     "roadmap": "Дорожная карта",
     "github": "GitHub",
     "cloud": "Cloud",
-    "addToFirefox": "Добавить в Firefox",
-    "installForFirefox": "Добавить в Firefox",
     "installForChrome": "Добавить в Chrome",
     "sendToComputer": "Отправить на компьютер",
     "linkCopied": "Ссылка скопирована"
   },
   "footer": {
-    "tagline": "Бесплатный инструмент с открытым кодом для скриншотов в Chrome и Firefox.",
     "productHead": "Продукт",
     "projectHead": "Проект",
     "docs": "Документация",
@@ -28,9 +25,7 @@
     "languageLabel": "Язык",
     "compare": "Сравнение"
   },
-  "meta": {
-    "ogDefaultAlt": "One Frame: скриншоты всей страницы и аннотации для Chrome и Firefox. Бесплатно, с открытым кодом и локальной обработкой."
-  },
+  "meta": {},
   "breadcrumbHome": "Главная",
   "permissionTable": {
     "permission": "Разрешение",

@@ -3,10 +3,6 @@
     "message": "Volledige pagina screenshot & schermrecorder - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "Volledige pagina screenshot - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "Screenshot van de volledige pagina met één klik. Open source, 100% privé, geen account, geen uploads.",
     "description": "Extension description shown in the Chrome Web Store and extensions page."

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { IS_FIREFOX, RECORDING_SUPPORTED } from '../shared/browser';
+import { RECORDING_SUPPORTED } from '../shared/browser';
 import { openShortcutSettings } from '../shared/settings-navigation';
 import { IconKeyboard } from '../shared/icons';
 
@@ -73,9 +73,7 @@ export function ShortcutSettings(panel: {
         <h2 id="settings-shortcuts">{t('settingsKeyboardShortcuts')}</h2>
       </div>
       <h3>{t('settingsBrowserShortcuts')}</h3>
-      <p class="settings-hint">
-        {t(IS_FIREFOX ? 'settingsBrowserScreenshotShortcutsHint' : 'settingsBrowserShortcutsHint')}
-      </p>
+      <p class="settings-hint">{t('settingsBrowserShortcutsHint')}</p>
       {readError && <p role="alert">{t('settingsShortcutsReadError')}</p>}
       <dl class="shortcut-bindings">
         {[...captureCommands, ...(RECORDING_SUPPORTED ? recordingCommands : [])].map(
@@ -100,7 +98,6 @@ export function ShortcutSettings(panel: {
         {t('settingsChangeShortcuts')}
       </button>
       <p class="settings-hint">{t('settingsShortcutConflictHint')}</p>
-      {IS_FIREFOX && <p class="settings-hint">{t('settingsFirefoxShortcutsHint')}</p>}
       <h3>{t('settingsEditorShortcuts')}</h3>
       <p class="settings-hint">{t('settingsEditorShortcutsHint')}</p>
       <button

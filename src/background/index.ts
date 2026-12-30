@@ -6,7 +6,6 @@ import {
   finishCaptureProgress,
 } from './capture-progress';
 import { downloadDataUrl } from '../shared/download';
-import { IS_FIREFOX } from '../shared/browser';
 /**
  * One Frame background service worker.
  *
@@ -76,21 +75,6 @@ import { restoreRecBadge } from '@/background/recording';
 
 const EDITOR_URL = chrome.runtime.getURL('src/editor/index.html');
 const POPUP_URL = 'src/popup/index.html';
-/**
- * First-run page: a tall article that invites the first capture, hosted on the
- * site rather than bundled. It has to be an ordinary https page — Chrome
- * refuses script injection into a chrome-extension:// tab whatever the
- * manifest asks for, so a bundled welcome page is the one page the capture it
- * invites can never read. Carries the version and UI language only, same as
- * UNINSTALL_URL; the page reads `hl` to send the visitor to their own locale.
- */
-const WELCOME_URL = 'https://openscreenshot.app/welcome';
-/**
- * Where an uninstall lands. Query carries
- * the extension version and UI locale only — never a page URL, title, or
- * capture.
- */
-const UNINSTALL_URL = 'https://openscreenshot.app/uninstall';
 /** Icon context-menu checkbox that toggles express mode. */
 const MENU_EXPRESS_ID = 'oss-express';
 /** Page-menu and icon-menu items that open the settings pane in a tab. */
@@ -114,27 +98,11 @@ const CAPTURE_THROTTLE_MS = 500;
 /** Time to let the page paint/composite after each scroll before capturing. */
 const PAINT_SETTLE_MS = 60;
 
-// A fresh install opens the welcome page — a tall article built to make the
-// first one-click capture look good. Updates open nothing. The express
-// migration runs before the menus so the checkbox reads the post-migration
-// value.
+// The express migration runs before the menus so the checkbox reads the
+// post-migration value. Installs and updates never open an extra tab.
 chrome.runtime.onInstalled.addListener((details) => {
   void migrateExpressDefault(details.reason).then(() => createContextMenus());
-  if (!IS_FIREFOX && details.reason === 'install') void chrome.tabs.create({ url: welcomeUrl() });
 });
-
-/** The welcome URL with the same two values the uninstall URL carries. */
-function welcomeUrl(): string {
-  const manifest = chrome.runtime.getManifest();
-  return `${WELCOME_URL}?v=${manifest.version}&hl=${chrome.i18n.getUILanguage()}`;
-}
-
-// Registered on every worker start so it survives service-worker restarts.
-// Version and locale only — see UNINSTALL_URL.
-if (!IS_FIREFOX)
-  void chrome.runtime.setUninstallURL(
-    `${UNINSTALL_URL}?v=${chrome.runtime.getManifest().version}&hl=${chrome.i18n.getUILanguage()}`,
-  );
 
 /** Contexts the capture menu appears in — everywhere on a page. */
 const MENU_CONTEXTS: NonNullable<chrome.contextMenus.CreateProperties['contexts']> = [
@@ -342,29 +310,6 @@ chrome.runtime.onMessage.addListener((message: unknown, sender, sendResponse) =>
     void syncExpressMode();
     return false;
   }
-  if ((message as { type?: string })?.type === 'PICKER_PROBE') {
-    // The Firefox smoke arms this. A page cannot set the flag or read the rect.
-    const reported = message as { width?: unknown; height?: unknown };
-    const width = reported.width;
-    const height = reported.height;
-    const rect =
-      typeof width === 'number' &&
-      typeof height === 'number' &&
-      Number.isFinite(width) &&
-      Number.isFinite(height)
-        ? { width, height }
-        : null;
-    void (async () => {
-      try {
-        const stored = await chrome.storage.local.get('openscreenshot:picker-probe');
-        if (stored['openscreenshot:picker-probe'] !== true) return;
-        await chrome.storage.local.set({ 'openscreenshot:picker-rect': rect });
-      } catch {
-        // Unit tests run this worker without storage.
-      }
-    })();
-    return false;
-  }
   if ((message as { type?: string })?.type === 'GET_CAPTURE_PROGRESS') {
     sendResponse(getCaptureProgress());
     return false;
@@ -416,12 +361,8 @@ async function runCapture(mode: CaptureMode, repeatRegion: boolean): Promise<voi
   }
   // Chrome refuses script injection on file:// pages until the user turns on
   // "Allow access to file URLs", and the raw failure only says "Cannot access
-  // contents of the page". Firefox always answers false here, so skip it there.
-  if (
-    !IS_FIREFOX &&
-    tab.url?.startsWith('file:') &&
-    !(await chrome.extension.isAllowedFileSchemeAccess())
-  ) {
+  // contents of the page".
+  if (tab.url?.startsWith('file:') && !(await chrome.extension.isAllowedFileSchemeAccess())) {
     broadcast({
       type: 'CAPTURE_ERROR',
       code: 'file-access',
@@ -592,14 +533,6 @@ async function captureRegion(tab: chrome.tabs.Tab, repeat = false): Promise<void
 
 async function captureElement(tab: chrome.tabs.Tab): Promise<void> {
   const tabId = tab.id as number;
-  let probe: boolean;
-  try {
-    const stored = await chrome.storage.local.get('openscreenshot:picker-probe');
-    probe = stored['openscreenshot:picker-probe'] === true;
-    if (probe) await chrome.storage.local.remove('openscreenshot:picker-rect');
-  } catch {
-    probe = false;
-  }
   const selection = await execInTab(tabId, selectElement, [
     {
       title: chrome.i18n.getMessage('elementPickerTitle'),
@@ -612,7 +545,6 @@ async function captureElement(tab: chrome.tabs.Tab): Promise<void> {
       larger: chrome.i18n.getMessage('elementPickerLarger'),
       smaller: chrome.i18n.getMessage('elementPickerSmaller'),
     },
-    probe,
   ]);
   if (!selection) return;
 

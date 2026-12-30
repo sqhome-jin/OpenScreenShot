@@ -1,7 +1,6 @@
 {
   "meta": {
-    "title": "로드맵 — One Frame",
-    "description": "One Frame 로드맵 — 오픈 소스 Chrome / Firefox 스크린샷 확장 프로그램의 계획된 기능과 아이디어. 모든 것이 100% 로컬로 남아요: 서버도, 계정도 없어요."
+    "title": "로드맵 — One Frame"
   },
   "doc": {
     "label": "출시됨, 그리고 검토 중",
@@ -304,11 +303,11 @@
     "heading": "다음에 나올 기능을 정해 주세요.",
     "body": "사람들이 요청하는 것이 곧 만들어져요.",
     "button": "기능 제안하기",
-    "fine": "직접 만들어 보고 싶나요? 풀 리퀘스트를 환영해요. <a href=\"https://github.com/sqhome-jin/OpenScreenShot/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">기여 가이드</a>를 확인하세요."
+    "fine": "직접 만들어 보고 싶나요? 풀 리퀘스트를 환영해요. <a href=\"https://github.com/sqhome-jin/one-frame/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">기여 가이드</a>를 확인하세요."
   },
   "priorities": {
     "heading": "다음 우선순위 제안",
     "lead": "먼저 로컬 OCR과 스크린샷 합치기를 검토합니다. 이는 사용자 피드백으로 검증할 가설이며 출시 약속이 아닙니다. 녹화에서는 녹화 중간 구간 삭제를 우선합니다.",
-    "guidance": "Express 모드를 단순하게 유지합니다. 추가 선택지는 캡처 옵션, 편집 도구, 기록에 배치해 기본 캡처 과정의 단계를 늘리지 않습니다. 새로운 스크린샷 작업은 Chrome과 Firefox를 지원해야 하며, 녹화 기능은 브라우저에 따라 다릅니다."
+    "guidance": "Keep Express mode simple. Put additional choices in capture options, editor tools, or history without adding steps to the default capture flow. New screenshot workflows should support Chrome and Chromium; recording capabilities remain browser-dependent."
   }
 }

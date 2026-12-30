@@ -27,7 +27,7 @@ One Frame は私たちの製品です。このページでは One Frame が合�
 
 ## ブラウザ: One Frame
 
-[One Frame](https://github.com/sqhome-jin/OpenScreenShot) は、[Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) と [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/) 向けの MIT ライセンスの拡張機能です。ページ全体、表示領域、選択範囲、1 つの要素をキャプチャできます。その後、矢印、図形、テキスト、手順番号、ぼかし、切り抜きを備えたエディタが開き、PNG、JPEG、WebP、PDF で書き出せます。キャプチャと編集はブラウザ内で実行され、拡張機能がスクリーンショットや録画をアップロードすることはありません。各モードは[ドキュメント](/ja/docs/)で説明しています。
+[One Frame](https://github.com/sqhome-jin/one-frame) は、[Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) と [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/) 向けの MIT ライセンスの拡張機能です。ページ全体、表示領域、選択範囲、1 つの要素をキャプチャできます。その後、矢印、図形、テキスト、手順番号、ぼかし、切り抜きを備えたエディタが開き、PNG、JPEG、WebP、PDF で書き出せます。キャプチャと編集はブラウザ内で実行され、拡張機能がスクリーンショットや録画をアップロードすることはありません。各モードは[ドキュメント](/ja/docs/)で説明しています。
 
 Chrome 版では、任意でマイク、タブの音声、ウェブカメラを加えて[タブを録画](/ja/docs/#record)し、MP4 または WebM で書き出すこともできます。Firefox 版はスクリーンショットのみに対応しています。
 

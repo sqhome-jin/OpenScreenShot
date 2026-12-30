@@ -27,7 +27,7 @@ One Frame 是我們的產品。本頁會說明它不適合的情況，也不替�
 
 ## 瀏覽器：One Frame
 
-[One Frame](https://github.com/sqhome-jin/OpenScreenShot) 是採用 MIT 授權的 [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) 和 [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/) 擴充功能。它可以擷取整個網頁、可見範圍、選取區域或單一元素。接著它會開啟編輯器，提供箭頭、形狀、文字、步驟編號、模糊和裁切，並匯出 PNG、JPEG、WebP 或 PDF。擷取和編輯都在你的瀏覽器中執行，擴充功能不會上傳你的截圖或錄影。[說明文件](/zh-tw/docs/)涵蓋每一種模式。
+[One Frame](https://github.com/sqhome-jin/one-frame) 是採用 MIT 授權的 [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) 和 [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/) 擴充功能。它可以擷取整個網頁、可見範圍、選取區域或單一元素。接著它會開啟編輯器，提供箭頭、形狀、文字、步驟編號、模糊和裁切，並匯出 PNG、JPEG、WebP 或 PDF。擷取和編輯都在你的瀏覽器中執行，擴充功能不會上傳你的截圖或錄影。[說明文件](/zh-tw/docs/)涵蓋每一種模式。
 
 Chrome 版也能[錄製分頁](/zh-tw/docs/#record)，可選擇加入麥克風、分頁音訊和視訊鏡頭，並匯出 MP4 或 WebM。Firefox 版只能截圖。
 

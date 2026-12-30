@@ -1,24 +1,15 @@
-import { IS_FIREFOX } from './browser';
 import { toDownloadPath } from './utils';
 
 /** Fallback revoke delay when `chrome.downloads.onChanged` never reports a terminal state. */
 export const BLOB_URL_REVOKE_FALLBACK_MS = 10000;
 
-/** Firefox rejects data: downloads; its background page can own a blob URL. */
+/** Download a generated data URL through the Chrome downloads API. */
 export async function downloadDataUrl(dataUrl: string, name: string): Promise<void> {
-  const filename = toDownloadPath(name);
-  if (!IS_FIREFOX) {
-    await chrome.downloads.download({ url: dataUrl, filename, saveAs: false });
-    return;
-  }
-  const blob = await (await fetch(dataUrl)).blob();
-  const url = URL.createObjectURL(blob);
-  try {
-    await chrome.downloads.download({ url, filename, saveAs: false });
-  } finally {
-    // Match PDF export: let the browser begin reading before releasing the URL.
-    setTimeout(() => URL.revokeObjectURL(url), BLOB_URL_REVOKE_FALLBACK_MS);
-  }
+  await chrome.downloads.download({
+    url: dataUrl,
+    filename: toDownloadPath(name),
+    saveAs: false,
+  });
 }
 
 /**

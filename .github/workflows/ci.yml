@@ -54,12 +54,6 @@ jobs:
       - name: Build
         run: pnpm run build
 
-      - name: Build Firefox
-        run: pnpm run build:firefox
-
-      - name: Validate Firefox
-        run: pnpm run lint:firefox
-
       - name: Build the site
         run: pnpm run site:build
 
@@ -67,9 +61,7 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: one-frame-dist
-          path: |
-            dist
-            dist-firefox
+          path: dist
 
   # These smokes need nothing but a page load. smoke:recorder and
   # smoke:media stay manual on purpose: the first records a real WebM through
@@ -133,29 +125,3 @@ jobs:
 
       - name: Editor keyboard smoke
         run: pnpm run smoke:editor
-
-  firefox-smoke:
-    needs: build
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
-        with:
-          node-version: 22
-          cache: pnpm
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
-        with:
-          python-version: '3.12'
-      - uses: browser-actions/setup-firefox@0bc507ddf224827e3b1af68e014d5e42ab93e795 # v1
-        id: firefox
-        with:
-          firefox-version: latest
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm run icons
-      - run: pnpm run package:firefox
-      - run: python -m pip install -r tests/browser/requirements-firefox.txt
-      - name: Exercise real Firefox capture and export
-        env:
-          FIREFOX_BIN: ${{ steps.firefox.outputs.firefox-path }}
-        run: python tests/browser/firefox-smoke.py

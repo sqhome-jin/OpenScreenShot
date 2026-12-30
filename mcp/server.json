@@ -5,7 +5,7 @@
   "description": "Capture website screenshots (viewport or full page) with local Chrome, or on OpenScreenShot Cloud.",
   "websiteUrl": "https://openscreenshot.app",
   "repository": {
-    "url": "https://github.com/sqhome-jin/OpenScreenShot",
+    "url": "https://github.com/sqhome-jin/one-frame",
     "source": "github",
     "subfolder": "mcp"
   },

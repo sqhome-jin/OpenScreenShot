@@ -9,9 +9,9 @@
 A local CLI and MCP server. It drives the Chrome already on your machine.<br />
 Local by default, with no account and no API key. [OpenScreenShot Cloud](#openscreenshot-cloud-optional) is optional.
 
-[![npm](https://img.shields.io/npm/v/one-frame?color=E8503A)](https://www.npmjs.com/package/one-frame) [![npm downloads](https://img.shields.io/npm/dt/one-frame?label=downloads&color=1B1A17)](https://www.npmjs.com/package/one-frame) [![License](https://img.shields.io/badge/license-MIT-1B1A17)](https://github.com/sqhome-jin/OpenScreenShot/blob/main/LICENSE) [![Node](https://img.shields.io/node/v/one-frame?color=1B1A17)](https://nodejs.org)
+[![npm](https://img.shields.io/npm/v/one-frame?color=E8503A)](https://www.npmjs.com/package/one-frame) [![npm downloads](https://img.shields.io/npm/dt/one-frame?label=downloads&color=1B1A17)](https://www.npmjs.com/package/one-frame) [![License](https://img.shields.io/badge/license-MIT-1B1A17)](https://github.com/sqhome-jin/one-frame/blob/main/LICENSE) [![Node](https://img.shields.io/node/v/one-frame?color=1B1A17)](https://nodejs.org)
 
-[Website](https://openscreenshot.app) · [CLI guide](https://openscreenshot.app/blog/screenshot-cli/) · [MCP guide](https://openscreenshot.app/blog/screenshot-mcp-server/) · [Report a bug](https://github.com/sqhome-jin/OpenScreenShot/issues)
+[Website](https://openscreenshot.app) · [CLI guide](https://openscreenshot.app/blog/screenshot-cli/) · [MCP guide](https://openscreenshot.app/blog/screenshot-mcp-server/) · [Report a bug](https://github.com/sqhome-jin/one-frame/issues)
 
 </div>
 
@@ -236,7 +236,7 @@ Each capture starts a fresh headless browser with an empty profile.
   the network is quiet (`networkidle2`), for up to 30 seconds.
 
 For signed-in pages, annotations, or PDF export, use the
-[One Frame browser extension](https://openscreenshot.app) for Chrome and Firefox.
+[One Frame browser extension](https://openscreenshot.app) for Chrome and Chromium browsers.
 
 ## OpenScreenShot Cloud (optional)
 
@@ -371,7 +371,7 @@ has no extra wait option yet.
 
 ## Links
 
-- Source: [`mcp/` in sqhome-jin/OpenScreenShot](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp)
-- Browser extension: [Chrome Web Store](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/one-frame/)
+- Source: [`mcp/` in sqhome-jin/one-frame](https://github.com/sqhome-jin/one-frame/tree/main/mcp)
+- Browser extension: [Chrome Web Store](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic)
 
 MIT © One Frame

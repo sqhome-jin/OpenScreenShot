@@ -1,7 +1,6 @@
 {
   "meta": {
-    "title": "路线图 — One Frame",
-    "description": "One Frame 路线图——这款开源 Chrome / Firefox 截图扩展计划中的功能与想法。一切保持 100% 本地：没有服务器，没有账号。"
+    "title": "路线图 — One Frame"
   },
   "doc": {
     "label": "已发布与探索中",
@@ -304,11 +303,11 @@
     "heading": "决定下一个发布什么。",
     "body": "大家要什么，就做什么。",
     "button": "提出功能建议",
-    "fine": "想亲手实现其中一个？欢迎 Pull Request。参见<a href=\"https://github.com/sqhome-jin/OpenScreenShot/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">贡献指南</a>。"
+    "fine": "想亲手实现其中一个？欢迎 Pull Request。参见<a href=\"https://github.com/sqhome-jin/one-frame/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">贡献指南</a>。"
   },
   "priorities": {
     "heading": "建议的下一步优先事项",
     "lead": "优先探索本地 OCR 和合并截图。这些是需要用户反馈验证的设想，不是发布承诺。录屏方面，优先支持删除录制中间的片段。",
-    "guidance": "保持 Express 模式简洁。将额外选项放在截图设置、编辑工具或历史记录中，不增加默认截图流程的步骤。新的截图工作流应支持 Chrome 和 Firefox；录屏能力仍取决于浏览器。"
+    "guidance": "Keep Express mode simple. Put additional choices in capture options, editor tools, or history without adding steps to the default capture flow. New screenshot workflows should support Chrome and Chromium; recording capabilities remain browser-dependent."
   }
 }

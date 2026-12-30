@@ -27,7 +27,7 @@ None of these tools runs on Android or iOS. A browser extension sees only the we
 
 ## In the browser: One Frame
 
-[One Frame](https://github.com/sqhome-jin/OpenScreenShot) is an MIT-licensed extension for [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) and [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). It captures a full page, the visible area, a selected region, or one element. It then opens an editor with arrows, shapes, text, step numbers, blur, and crop, and exports PNG, JPEG, WebP, or PDF. Capture and editing run in your browser, and the extension does not upload your screenshots or recordings. The [documentation](/docs/) covers each mode.
+[One Frame](https://github.com/sqhome-jin/one-frame) is an MIT-licensed extension for [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) and [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). It captures a full page, the visible area, a selected region, or one element. It then opens an editor with arrows, shapes, text, step numbers, blur, and crop, and exports PNG, JPEG, WebP, or PDF. Capture and editing run in your browser, and the extension does not upload your screenshots or recordings. The [documentation](/docs/) covers each mode.
 
 The Chrome build also [records a tab](/docs/#record) with optional microphone, tab audio, and webcam, and exports MP4 or WebM. The Firefox build takes screenshots only.
 

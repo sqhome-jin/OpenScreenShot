@@ -10,40 +10,13 @@ import pkg from './package.json' with { type: 'json' };
 // (what the Chrome Web Store reads) inherits it at build time. CI sets
 // package.json from the release tag, so tag -> zip name -> manifest all match.
 // https://vitejs.dev/config/
-export default defineConfig(({ mode }) => {
-  const firefox = mode === 'firefox';
-  const outDir = firefox ? 'dist-firefox' : 'dist';
+export default defineConfig(() => {
+  const outDir = 'dist';
   const browserManifest = { ...manifest, version: pkg.version };
-  if (firefox) {
-    // CRXJS emits Firefox's module background page from this entry.
-    Object.assign(browserManifest, {
-      // The Firefox build has no recorder, so its name must not offer one.
-      name: '__MSG_extNameFirefox__',
-      background: { scripts: ['src/background/index.ts'], type: 'module' },
-      browser_specific_settings: {
-        gecko: {
-          id: 'one-frame@sqhome-jin.github.io',
-          strict_min_version: '140.0',
-          data_collection_permissions: {
-            required: ['none'],
-            optional: ['browsingActivity', 'websiteContent'],
-          },
-        },
-      },
-      permissions: manifest.permissions.filter((p) => p !== 'offscreen'),
-      optional_permissions: [],
-      optional_host_permissions: [],
-      web_accessible_resources: [],
-      commands: Object.fromEntries(
-        Object.entries(manifest.commands).filter(([key]) => !key.includes('recording')),
-      ),
-    });
-    Reflect.deleteProperty(browserManifest, 'minimum_chrome_version');
-  }
   return {
     plugins: [
       preact(),
-      crx({ manifest: browserManifest, browser: firefox ? 'firefox' : 'chrome' }),
+      crx({ manifest: browserManifest, browser: 'chrome' }),
       {
         // src/shared/theme-init.js sets data-theme before first paint and has to
         // stay a plain classic script outside the module graph (see its own
@@ -60,10 +33,7 @@ export default defineConfig(({ mode }) => {
     resolve: {
       alias: {
         '@/background/recording': fileURLToPath(
-          new URL(
-            firefox ? './src/background/recording-disabled.ts' : './src/background/recording.ts',
-            import.meta.url,
-          ),
+          new URL('./src/background/recording.ts', import.meta.url),
         ),
         '@': '/src',
       },
@@ -86,14 +56,10 @@ export default defineConfig(({ mode }) => {
           progress: 'src/progress/index.html',
           popup: 'src/popup/index.html',
           editor: 'src/editor/index.html',
-          ...(!firefox
-            ? {
-                offscreen: 'src/offscreen/index.html',
-                recorder: 'src/recorder/index.html',
-                control: 'src/control/index.html',
-                setup: 'src/setup/index.html',
-              }
-            : {}),
+          offscreen: 'src/offscreen/index.html',
+          recorder: 'src/recorder/index.html',
+          control: 'src/control/index.html',
+          setup: 'src/setup/index.html',
         },
       },
     },

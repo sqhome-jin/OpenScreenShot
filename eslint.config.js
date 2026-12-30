@@ -10,7 +10,6 @@ export default tseslint.config(
     // own worker reports the bundler's style, not ours.
     ignores: [
       '**/dist/**',
-      'dist-firefox/**',
       'node_modules/**',
       'public/**',
       'coverage/**',

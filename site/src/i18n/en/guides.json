@@ -22,7 +22,7 @@
         "output": "Output",
         "limit": "Known limit"
       },
-      "extension": "One Frame adds a full-page capture to Chrome, Edge, Firefox, Brave, Opera, Vivaldi, and Arc. It scrolls the page, keeps a fixed header once, handles a panel that scrolls inside the page, opens the result in an editor, and exports PNG, JPEG, WebP, or PDF. Everything runs on your device. The <a href=\"/docs/#modes\">capture mode reference</a> lists every option."
+      "extension": "One Frame adds a full-page capture to Chrome, Edge, Brave, Opera, Vivaldi, and Arc. It scrolls the page, keeps a fixed header once, handles a nested scroller, and lets you annotate or redact the result locally before exporting."
     },
     "use-cases": {
       "label": "Use cases",

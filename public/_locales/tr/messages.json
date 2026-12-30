@@ -3,10 +3,6 @@
     "message": "Tam Sayfa Ekran Görüntüsü ve Ekran Kaydedici - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "Tam Sayfa Ekran Görüntüsü - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "Tek tıkla tam sayfa ekran görüntüsü. Açık kaynak, %100 gizli, hesap yok, yükleme yok.",
     "description": "Extension description shown in the Chrome Web Store and extensions page."

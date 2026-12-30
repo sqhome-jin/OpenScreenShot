@@ -1,13 +1,9 @@
 {
-  "meta": {
-    "title": "Chrome 및 Firefox용 전체 페이지 스크린샷 — One Frame",
-    "description": "Chrome과 Firefox에서 전체 페이지를 캡처하세요. 주석을 추가하고 이미지나 PDF로 저장하는 모든 작업이 기기에서 처리됩니다. 무료 오픈 소스이며 계정이 필요하지 않습니다."
-  },
+  "meta": {},
   "hero": {
     "note": "무료 오픈 소스",
     "title1": "전체 페이지 스크린샷.",
     "title2": "모든 처리는 로컬에서. 개인정보는 안전하게. 사용은 간편하게.",
-    "sub": "Chrome이나 Firefox에서 페이지를 캡처하세요. 주석을 추가한 뒤 이미지나 PDF로 저장할 수 있습니다. 계정이 필요하지 않습니다.",
     "viewOnGithub": "GitHub에서 보기",
     "tablistLabel": "확장 프로그램 화면"
   },
@@ -41,7 +37,6 @@
   "proof": {
     "ariaLabel": "숫자로 보기",
     "users": "Chrome 웹 스토어 사용자 {n}명",
-    "firefoxUsers": "Firefox Add-ons 사용자 {n}명",
     "npm": "npm 다운로드 {n}회",
     "mit": "MIT 라이선스",
     "offline": "오프라인에서도 동작"
@@ -145,7 +140,6 @@
         "title": "편집하고 저장",
         "body": "주석을 추가한 뒤 스크린샷을 복사하거나 이미지 또는 PDF로 저장하세요. 내보낸 파일에는 워터마크가 없습니다."
       }
-    ],
-    "browsersFine": "스크린샷은 데스크톱 Firefox, Chrome, Edge, Brave, Arc 및 기타 Chromium 브라우저에서 지원됩니다. 녹화는 Chrome에서만 지원됩니다."
+    ]
   }
 }

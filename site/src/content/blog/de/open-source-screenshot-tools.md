@@ -27,7 +27,7 @@ Keines dieser Tools läuft auf Android oder iOS. Eine Browsererweiterung sieht n
 
 ## Im Browser: One Frame
 
-[One Frame](https://github.com/sqhome-jin/OpenScreenShot) ist eine MIT-lizenzierte Erweiterung für [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) und [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). Sie nimmt eine ganze Seite, den sichtbaren Bereich, einen Ausschnitt oder ein einzelnes Element auf. Dann öffnet sie einen Editor mit Pfeilen, Formen, Text, Schrittnummern, Unschärfe und Zuschneiden und exportiert PNG, JPEG, WebP oder PDF. Aufnahme und Bearbeitung laufen in deinem Browser, und die Erweiterung lädt deine Screenshots und Aufnahmen nicht hoch. Die [Dokumentation](/de/docs/) behandelt jeden Modus.
+[One Frame](https://github.com/sqhome-jin/one-frame) ist eine MIT-lizenzierte Erweiterung für [Chrome](https://chromewebstore.google.com/detail/jdobfadlejgpnkmmfhldkkkdmmnakaic) und [Firefox](https://addons.mozilla.org/firefox/addon/one-frame/). Sie nimmt eine ganze Seite, den sichtbaren Bereich, einen Ausschnitt oder ein einzelnes Element auf. Dann öffnet sie einen Editor mit Pfeilen, Formen, Text, Schrittnummern, Unschärfe und Zuschneiden und exportiert PNG, JPEG, WebP oder PDF. Aufnahme und Bearbeitung laufen in deinem Browser, und die Erweiterung lädt deine Screenshots und Aufnahmen nicht hoch. Die [Dokumentation](/de/docs/) behandelt jeden Modus.
 
 Die Chrome-Version [nimmt auch einen Tab auf](/de/docs/#record), optional mit Mikrofon, Tab-Audio und Webcam, und exportiert MP4 oder WebM. Die Firefox-Version nimmt nur Screenshots auf.
 

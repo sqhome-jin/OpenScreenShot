@@ -33,7 +33,7 @@ updated: 2026-10-21
 npx one-frame shot https://example.com --out example.png --full
 ```
 
-旗標有 `--out`（檔案，或用 `-` 表示 stdout）、`--full`、`--width`（200 到 3840，預設 1280）、`--height`（200 到 2160，預設 800），以及三個遮蓋旗標：`--redact`（CSS 選擇器）、`--redact-pattern`（`email`、`phone` 或 `secret`）和 `--redact-rect`（像素矩形）。遮蓋會在擷取前於頁面中畫上黑色方塊。結束代碼 0 表示已寫出檔案，1 表示擷取失敗，2 表示用法錯誤。`one-frame serve` 會透過 stdio 啟動 MCP 伺服器，內含一個工具 `capture_screenshot`，它接受 `url`、`fullPage`、`width`、`height`、`redact` 和 `cloud`，並回傳 PNG 圖片內容。[CLI 指南](/zh-tw/blog/screenshot-cli/)、[MCP 指南](/zh-tw/blog/screenshot-mcp-server/)和 [CI 指南](/zh-tw/blog/screenshots-for-ci/)涵蓋設定方式，[原始碼](https://github.com/sqhome-jin/OpenScreenShot/tree/main/mcp/src)則是參考依據。使用 `--cloud` 或 `cloud: true` 時，頁面會在 [OpenScreenShot Cloud](https://cloud.openscreenshot.app)（提供免費方案的託管 API）上渲染，CLI 也能寫出 JPEG、WebP、PDF、HTML 或 Markdown。
+旗標有 `--out`（檔案，或用 `-` 表示 stdout）、`--full`、`--width`（200 到 3840，預設 1280）、`--height`（200 到 2160，預設 800），以及三個遮蓋旗標：`--redact`（CSS 選擇器）、`--redact-pattern`（`email`、`phone` 或 `secret`）和 `--redact-rect`（像素矩形）。遮蓋會在擷取前於頁面中畫上黑色方塊。結束代碼 0 表示已寫出檔案，1 表示擷取失敗，2 表示用法錯誤。`one-frame serve` 會透過 stdio 啟動 MCP 伺服器，內含一個工具 `capture_screenshot`，它接受 `url`、`fullPage`、`width`、`height`、`redact` 和 `cloud`，並回傳 PNG 圖片內容。[CLI 指南](/zh-tw/blog/screenshot-cli/)、[MCP 指南](/zh-tw/blog/screenshot-mcp-server/)和 [CI 指南](/zh-tw/blog/screenshots-for-ci/)涵蓋設定方式，[原始碼](https://github.com/sqhome-jin/one-frame/tree/main/mcp/src)則是參考依據。使用 `--cloud` 或 `cloud: true` 時，頁面會在 [OpenScreenShot Cloud](https://cloud.openscreenshot.app)（提供免費方案的託管 API）上渲染，CLI 也能寫出 JPEG、WebP、PDF、HTML 或 Markdown。
 
 它是較弱選擇的情況：
 

@@ -7,13 +7,12 @@ const HOMEPAGE_LINK =
 
 // Live user and version counts. Read from shields.io and cached at the edge,
 // so nothing but this Worker ever talks to a third party. Two consumers share
-// this: the homepage (users/firefoxUsers in the proof strip, npm in the
-// developer section, injected server-side with HTMLRewriter — the markup
-// ships each item hidden and empty, and an item stays hidden when its
-// source doesn't answer) and the public /api/stats.json endpoint.
+// this: the homepage (users in the proof strip, npm in the developer section,
+// injected server-side with HTMLRewriter — the markup ships each item hidden
+// and empty, and an item stays hidden when its source doesn't answer) and the
+// public /api/stats.json endpoint.
 const STAT_SOURCES = {
   users: 'https://img.shields.io/chrome-web-store/users/jdobfadlejgpnkmmfhldkkkdmmnakaic.json',
-  firefoxUsers: 'https://img.shields.io/amo/users/one-frame.json',
   version: 'https://img.shields.io/chrome-web-store/v/jdobfadlejgpnkmmfhldkkkdmmnakaic.json',
 };
 // npm downloads come from api.npmjs.org itself: no key, and the shields.io
@@ -91,13 +90,12 @@ async function shieldValue(url, shape) {
 }
 
 async function siteStats() {
-  const [users, firefoxUsers, version, npm] = await Promise.all([
+  const [users, version, npm] = await Promise.all([
     shieldValue(STAT_SOURCES.users, STAT_SHAPE),
-    shieldValue(STAT_SOURCES.firefoxUsers, STAT_SHAPE),
     shieldValue(STAT_SOURCES.version, VERSION_SHAPE),
     npmDownloads(),
   ]);
-  const stats = { users, firefoxUsers, version, npm };
+  const stats = { users, version, npm };
   // A null is a timed-out lookup, not a value: cache it for a minute, not six
   // hours, so the next visitor gets a fresh try.
   const ttl = Object.values(stats).includes(null) ? 60 : STATS_TTL;
@@ -139,13 +137,12 @@ class StatItemRewriter {
  * every lookup being null skips the rewriter entirely.
  */
 async function withInjectedStats(assetPromise) {
-  const [response, users, firefoxUsers, npm] = await Promise.all([
+  const [response, users, npm] = await Promise.all([
     assetPromise,
     shieldValue(STAT_SOURCES.users, STAT_SHAPE),
-    shieldValue(STAT_SOURCES.firefoxUsers, STAT_SHAPE),
     npmDownloads(),
   ]);
-  if ([users, firefoxUsers, npm].every((v) => v === null)) return response;
+  if ([users, npm].every((v) => v === null)) return response;
   // Safe by construction, not by a guard here: .transform() returns
   // synchronously and runs StatRewriter.element() later, lazily, as the body
   // streams to the client, so a try/catch around this call can never see
@@ -154,34 +151,14 @@ async function withInjectedStats(assetPromise) {
   // never receives a string that could break the surrounding markup.
   return new HTMLRewriter()
     .on('[data-stat="users"]', new StatRewriter(users))
-    .on('[data-stat="firefoxUsers"]', new StatRewriter(firefoxUsers))
     .on('[data-stat="npm"]', new StatRewriter(npm))
     .on('[data-stat-item="users"]', new StatItemRewriter(users))
-    .on('[data-stat-item="firefoxUsers"]', new StatItemRewriter(firefoxUsers))
     .on('[data-stat-item="npm"]', new StatItemRewriter(npm))
     .transform(response);
 }
 
-/*
- * Uninstall feedback.
- *
- * This is the site's only write endpoint and the only place the project stores
- * anything a person typed. It takes what they wrote plus the two values the
- * uninstall URL already carried, and deliberately records nothing else — no
- * IP, no user agent, no referrer, no cookie, no id that outlives the request.
- * That is a promise made in PRIVACY.md and on the privacy page, so keep it:
- * anything added to this INSERT has to be disclosed there first.
- *
- * It replaced a mailto: link, which asked the sender to have a mail client,
- * find the send button in it, and hand over their own address to say "the
- * footer was missing". Most did not. The link stays on the page under the
- * form, for anyone who would rather write than type into a box.
- */
-const FEEDBACK_MAX_MESSAGE = 4000;
-const FEEDBACK_MAX_CONTACT = 200;
-/** Submissions one IP may make per window. The IP is used here and never stored. */
-const FEEDBACK_RATE_LIMIT = 5;
-const FEEDBACK_WINDOW_MS = 10 * 60 * 1000;
+const CAPTURE_ERROR_LIMIT = 5;
+const CAPTURE_ERROR_WINDOW_MS = 10 * 60 * 1000;
 
 /** Shape-check a value the client controls, and bound it. '' when it fails. */
 function boundedField(value, max, shape) {
@@ -192,11 +169,8 @@ function boundedField(value, max, shape) {
 
 /**
  * Per-isolate, per-window submission cap. A Worker isolate is neither shared
- * nor durable, so this is a speed bump against a stuck retry loop or one
- * bored visitor — not a defence against a distributed flood. D1 write limits
- * are the real backstop, and the endpoint stores too little to be worth
- * flooding. A Durable Object would make it exact, at the cost of a stateful
- * dependency for a form that sees a handful of writes a day.
+ * nor durable, so this is a speed bump against a stuck retry loop — not a
+ * defence against a distributed flood. D1 write limits are the real backstop.
  */
 function makeLimiter() {
   const hits = new Map();
@@ -204,69 +178,18 @@ function makeLimiter() {
     if (!ip) return false;
     const now = Date.now();
     for (const [key, times] of hits) {
-      const live = times.filter((t) => now - t < FEEDBACK_WINDOW_MS);
+      const live = times.filter((t) => now - t < CAPTURE_ERROR_WINDOW_MS);
       if (live.length === 0) hits.delete(key);
       else hits.set(key, live);
     }
     const mine = hits.get(ip) ?? [];
-    if (mine.length >= FEEDBACK_RATE_LIMIT) return true;
+    if (mine.length >= CAPTURE_ERROR_LIMIT) return true;
     hits.set(ip, [...mine, now]);
     return false;
   };
 }
 
-// Separate buckets with the same cap. A burst of error reports must not lock
-// the uninstall form, and the other way around.
-const feedbackLimited = makeLimiter();
 const captureErrorLimited = makeLimiter();
-
-function feedbackJson(status, body) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' },
-  });
-}
-
-async function submitFeedback(request, env) {
-  if (request.method !== 'POST') return feedbackJson(405, { error: 'method' });
-  // The form is same-origin; a cross-origin POST has no business here and the
-  // endpoint sends no CORS headers, so a browser would not surface the answer
-  // anyway. This makes the refusal explicit rather than incidental.
-  const origin = request.headers.get('Origin');
-  if (origin && new URL(origin).host !== new URL(request.url).host) {
-    return feedbackJson(403, { error: 'origin' });
-  }
-  if (!env.FEEDBACK_DB) return feedbackJson(503, { error: 'unavailable' });
-  if (feedbackLimited(request.headers.get('CF-Connecting-IP'))) {
-    return feedbackJson(429, { error: 'rate' });
-  }
-
-  let payload;
-  try {
-    payload = await request.json();
-  } catch {
-    return feedbackJson(400, { error: 'json' });
-  }
-
-  const message = boundedField(payload?.message, FEEDBACK_MAX_MESSAGE);
-  if (!message) return feedbackJson(400, { error: 'empty' });
-  const version = boundedField(payload?.version, 32, /^[\w.+-]*$/) || 'unknown';
-  const locale = boundedField(payload?.locale, 8, /^[a-z-]*$/) || 'en';
-  const contact = boundedField(payload?.contact, FEEDBACK_MAX_CONTACT);
-
-  try {
-    await env.FEEDBACK_DB.prepare(
-      'INSERT INTO feedback (version, locale, message, contact) VALUES (?, ?, ?, ?)',
-    )
-      .bind(version, locale, message, contact)
-      .run();
-  } catch {
-    // The page keeps the mail link visible, so a failure here costs the sender
-    // a second route rather than their words.
-    return feedbackJson(500, { error: 'write' });
-  }
-  return feedbackJson(201, { ok: true });
-}
 
 const CAPTURE_ERROR_MAX_MESSAGE = 4000;
 const CAPTURE_ERROR_MAX_DETAIL = 4000;
@@ -277,16 +200,9 @@ const CAPTURE_ERROR_MAX_VERSION = 32;
 const CAPTURE_ERROR_MAX_LOCALE = 16;
 
 const CHROME_EXTENSION_ORIGIN = 'chrome-extension://jdobfadlejgpnkmmfhldkkkdmmnakaic';
-// Firefox's moz-extension origin is a UUID generated per profile
-// (extensions.webextensions.uuids), not the stable add-on id
-// one-frame@sqhome-jin.github.io. There is no single published origin that every
-// install shares, so a UUID-shaped moz-extension origin is accepted.
 // CAPTURE_ERROR_ORIGINS can add further origins, such as an unpacked Chrome id.
 // The site itself does not call this endpoint; a missing Origin or
 // https://openscreenshot.app is refused. The popup always sends its extension origin.
-const MOZ_EXTENSION_ORIGIN =
-  /^moz-extension:\/\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-
 function captureErrorOrigin(origin, env) {
   if (!origin) return undefined;
   const extra = String(env?.CAPTURE_ERROR_ORIGINS ?? '')
@@ -294,7 +210,6 @@ function captureErrorOrigin(origin, env) {
     .map((item) => item.trim())
     .filter(Boolean);
   if (origin === CHROME_EXTENSION_ORIGIN || extra.includes(origin)) return origin;
-  if (MOZ_EXTENSION_ORIGIN.test(origin)) return origin;
   return undefined;
 }
 
@@ -384,7 +299,6 @@ async function route(url, request, env) {
   }
   const accept = request.headers.get('Accept') ?? '';
 
-  if (url.pathname === '/api/feedback') return submitFeedback(request, env);
   if (url.pathname === '/api/capture-errors') return submitCaptureError(request, env);
   if (url.pathname === '/api/stats.json') return siteStats();
 

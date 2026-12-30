@@ -3,10 +3,6 @@
     "message": "Скриншот всей страницы и запись экрана - One Frame",
     "description": "Extension name shown in Chrome UI."
   },
-  "extNameFirefox": {
-    "message": "Скриншот всей страницы - One Frame",
-    "description": "Extension name in the Firefox build, which takes screenshots only and has no recorder."
-  },
   "extDesc": {
     "message": "Скриншот всей страницы в один клик. Открытый код, 100% приватно, без аккаунта, без загрузок.",
     "description": "Extension description shown in the Chrome Web Store and extensions page."
@@ -2473,9 +2469,6 @@
     "message": "Завершение снимка экрана…",
     "description": "Capture overlay status."
   },
-  "firefoxScreenshotOnly": {
-    "message": "Firefox поддерживает создание и редактирование скриншотов. Запись экрана доступна в Chrome."
-  },
   "settingsKeyboardShortcuts": {
     "message": "Сочетания клавиш"
   },
@@ -2508,12 +2501,6 @@
   },
   "settingsShortcutsReadError": {
     "message": "Не удалось загрузить сочетания клавиш. Вернитесь на эту страницу, чтобы повторить попытку."
-  },
-  "settingsFirefoxShortcutsHint": {
-    "message": "Если настройки не открываются напрямую, используйте менеджер дополнений Firefox → меню с шестерёнкой → Управление сочетаниями клавиш расширений."
-  },
-  "settingsBrowserScreenshotShortcutsHint": {
-    "message": "Эти сочетания делают снимки экрана при просмотре страниц. Назначениями управляет браузер."
   },
   "settingsStopRecording": {
     "message": "Остановить запись"

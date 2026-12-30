@@ -1,7 +1,6 @@
 {
   "meta": {
-    "title": "Hoja de ruta — One Frame",
-    "description": "Hoja de ruta de One Frame: funciones previstas e ideas para la extensión de capturas de código abierto para Chrome / Firefox. Todo sigue 100 % local: sin servidores, sin cuentas."
+    "title": "Hoja de ruta — One Frame"
   },
   "doc": {
     "label": "Publicado y en estudio",
@@ -304,11 +303,11 @@
     "heading": "Decide qué llega después.",
     "body": "Lo que la gente pide es lo que se construye.",
     "button": "Sugerir una función",
-    "fine": "¿Quieres construir una de estas? Los pull requests son bienvenidos. Consulta la <a href=\"https://github.com/sqhome-jin/OpenScreenShot/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">guía de contribución</a>."
+    "fine": "¿Quieres construir una de estas? Los pull requests son bienvenidos. Consulta la <a href=\"https://github.com/sqhome-jin/one-frame/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener\">guía de contribución</a>."
   },
   "priorities": {
     "heading": "Próximas prioridades sugeridas",
     "lead": "Explorar primero el OCR local y la combinación de capturas. Son hipótesis que se validarán con los comentarios de los usuarios, no compromisos de lanzamiento. En la grabación, la prioridad es eliminar fragmentos del medio de una toma.",
-    "guidance": "Mantener sencillo el modo Express. Ofrecer opciones adicionales en la captura, las herramientas del editor o el historial sin añadir pasos al flujo predeterminado. Los nuevos flujos de capturas deben admitir Chrome y Firefox; las funciones de grabación dependen del navegador."
+    "guidance": "Keep Express mode simple. Put additional choices in capture options, editor tools, or history without adding steps to the default capture flow. New screenshot workflows should support Chrome and Chromium; recording capabilities remain browser-dependent."
   }
 }
